@@ -8,6 +8,7 @@
 * XDebug
 
 ## IDE/text
+* [jsfiddle](http://jsfiddle.net/)
 * Aptana Studio
 * Genie
 
