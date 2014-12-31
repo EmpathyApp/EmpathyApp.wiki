@@ -9,4 +9,5 @@ Software or library | Incompatabilities | Notes
 --- | --- | ---
 [Javascript](http://kangax.github.io/compat-table/es5/) | |
 [WebRTC](http://iswebrtcreadyyet.com/) | |
-
+[jQuery]()
+[php]()
