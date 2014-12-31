@@ -1,5 +1,6 @@
 
 ### Psychology
+❀ Don't do anything that isn't play ❀
 
 #### Pomodoro
 
