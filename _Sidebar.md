@@ -8,3 +8,10 @@
   * [[Docs and support]]
   * [[Licensing]]
   * [[Risks and defects]]
+* Checklists/templates
+  * [[Development|Development checklist]]
+  * [[Problem solving|Problem solving template]]
+  * Testing
+  * Documentation
+  * Design
+  * [[Bug reporting|Bug reporting checklist]]
