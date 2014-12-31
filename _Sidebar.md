@@ -15,3 +15,4 @@
   * Documentation
   * Design
   * [[Bug reporting|Bug reporting checklist]]
+  * [Release](http://www.construx.com/Sample_Release_Checklist/)
