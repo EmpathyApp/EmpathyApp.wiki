@@ -1,7 +1,23 @@
 This page covers both UX design and graphics design
 
-### Usability testing
+## UX design
 
 ### Design considerations
 * Is the web app mobile-friendly ("responsive)?
+* What is the onboarding (first-use) experience?
 
+### Use cases
+Drawing
+
+### Usability testing
+
+## Graphics design
+
+### Resources for free projects
+* [Creative commons search](http://search.creativecommons.org/)
+
+### Vector-based graphics
+GNU/Linux: inkscape
+
+### Bitmap graphics
+GNU/Linux: gimp
