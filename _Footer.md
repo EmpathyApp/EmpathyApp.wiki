@@ -1,1 +1,1 @@
-Checklists: [[Development|Development checklist]], [[Problem solving|Problem solving checklist]], Testing, Documentation, Design
+Checklists/templates: [[Development|Development checklist]], [[Problem solving|Problem solving template]], Testing, Documentation, Design
