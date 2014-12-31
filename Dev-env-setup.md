@@ -1,7 +1,0 @@
-# Local
-
-## Ubuntu
-
-
-# Remote
-
