@@ -1,6 +1,6 @@
 Welcome to the EmpathyApp wiki! Below are links about software development and in the area to the right you can find other wiki pages
 
-#### (Traditional) software development ⚛
+##### Traditional software development ⚛
 * [Software development](http://en.wikipedia.org/wiki/Software_development)
 * [Software development process](http://en.wikipedia.org/wiki/Software_development_process)
 * [Lightweight](http://en.wikipedia.org/wiki/Lightweight_methodology)
