@@ -1,6 +1,6 @@
 * [Home](https://github.com/EmpathyApp/EmpathyApp/wiki)
 * [[Test protocol]]
-* Workflow
+* [[Workflow]]
   * [[Designing]] ([[tools|Design tools]])
   * [[Coding]] ([[tools|Dev tools]])
   * [[Testing]] ([[tools|Test tools]])
