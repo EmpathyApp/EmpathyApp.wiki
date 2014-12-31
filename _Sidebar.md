@@ -1,8 +1,8 @@
 * [Home](https://github.com/EmpathyApp/EmpathyApp/wiki)
 * Workflow
+  * [[Designing]]
   * [[Coding]]
   * [[Testing]]
-  * [[Designing]]
 * External software
   * [[Docs and support]]
   * [[Licensing]]
