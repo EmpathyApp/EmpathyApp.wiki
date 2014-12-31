@@ -3,9 +3,9 @@
 2. Description
 
 3. Log
-```
-logcat output here
-```
+    ```
+    logcat output here
+    ```
 
 4. Book references
 
@@ -14,13 +14,11 @@ logcat output here
 6. Documentation
 
 7. Searching the web
-
-    links here
+  * link1
 
 8. Email support
 
 9. Stackoverflow
 
 10. Listing approaches for solving
-* 
-* 
+  * approach1
