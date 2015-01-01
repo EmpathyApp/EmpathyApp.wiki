@@ -3,6 +3,6 @@
 * Prototyping
   * [Evolus Pencil](http://pencil.evolus.vn/Stencils-Templates.html)
 * Vector-based graphics
-  * GNU/Linux: inkscape
+  * inkscape
 * Bitmap graphics
-  * GNU/Linux: gimp
+  * gimp
