@@ -1,9 +1,13 @@
 #### Activities
 * Requirements
 * User experience design
+  * Use cases
+  * Prototyping/mockups
 * Technical design
 * Construction
 * Testing
+  * Technical
+  * Usability
 * Debugging
 * Deployment
 * Maintenance
