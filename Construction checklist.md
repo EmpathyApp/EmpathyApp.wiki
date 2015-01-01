@@ -18,3 +18,14 @@
   * Repeating [3, 4, 5, 6]
 8. Commit and push
   * Commit comments: What has been added/changed? Which issue?
+
+###### Other considerations
+* Psychology:
+  * Don't do anything that isn't play ❀
+  * Pomodoro technique
+* Coding standard:
+  * Naming system:
+    * using suffix to indicate type (important for loosly typed languages)
+    * using prefix to indicate scope
+  * Comments formatting:
+    * Using PPP (Pseudocode programming process)
