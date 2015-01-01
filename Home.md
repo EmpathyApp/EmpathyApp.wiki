@@ -13,10 +13,3 @@ Maintenance |
 All issue labels that don't have a special sign as a prefix are mapped to the table above
 
 Remember: Don’t do anything that isn’t play❣
-
-
-- [ ] a task list item
-- [ ] list syntax required
-- [ ] normal **formatting**, @mentions, #1234 refs
-- [ ] incomplete
-- [x] completed
