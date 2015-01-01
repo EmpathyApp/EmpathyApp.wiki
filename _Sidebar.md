@@ -8,6 +8,7 @@
   * [[Docs and support]]
   * [[Licensing]]
   * [[Risks and defects]]
+  * [[Compatability]]
 * Checklists/templates
   * [[Development|Development checklist]]
   * [[Problem solving|Problem solving template]]
