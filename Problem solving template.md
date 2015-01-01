@@ -6,20 +6,13 @@
     ```
     logcat output here
     ```
-
-4. Book references
-
-5. Search term
-
-6. Documentation [link](https://github.com/EmpathyApp/EmpathyApp/wiki/External-software)
-
-7. Searching the web
-  * link1
-
-8. Email support [link](https://github.com/EmpathyApp/EmpathyApp/wiki/External-software)
-9. Posting on stackoverflow
-
-10. Listing approaches for solving
-  * approach1
-
-11. Go back to construction
+4. Research
+  * Book references
+  * Searching the web - Considering search terms
+    * _link1
+  * Documentation [link](https://github.com/EmpathyApp/EmpathyApp/wiki/External-software)
+  * Send email to support [link](https://github.com/EmpathyApp/EmpathyApp/wiki/External-software)
+  * Posting on stackoverflow
+5. Listing approaches for solving
+  * _approach1
+6. Go back to [[construction|https://github.com/EmpathyApp/EmpathyApp/wiki/Development-checklist)]], step 3: PPP
