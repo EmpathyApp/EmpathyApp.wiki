@@ -10,5 +10,6 @@ Bug fixing | | [link]() | [link](https://github.com/EmpathyApp/EmpathyApp/labels
 Deployment | 
 Maintenance |
 
+All issue labels that don't have a special sign as a prefix are mapped to the table above
 
 Remember: Don’t do anything that isn’t play❣
