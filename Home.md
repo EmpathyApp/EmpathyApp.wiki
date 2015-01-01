@@ -1,1 +1,1 @@
-Welcome to the EmpathyApp wiki!
+Welcome to the EmpathyApp wiki! And remember: Don’t do anything that isn’t play❣
