@@ -9,5 +9,7 @@ Software or library | Incompatabilities | Notes
 --- | --- | ---
 [Javascript](http://kangax.github.io/compat-table/es5/) | |
 [WebRTC](http://iswebrtcreadyyet.com/) | |
-[jQuery]()
-[php]()
+[jQuery](http://jquery.com/browser-support/) | |
+php | | Server side, so no problem
+raphael | | is a javascript lib that uses svg (and two other libs)
+[svg](http://caniuse.com/#feat=svg) | |
