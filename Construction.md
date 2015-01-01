@@ -1,8 +1,7 @@
 
 ### Psychology
-❀ Don't do anything that isn't play ❀
-
-#### Pomodoro
+* Don't do anything that isn't play ❀
+* Pomodoro technique
 
 ### Comments formatting
 * Using PPP (Pseudocode programming process)
