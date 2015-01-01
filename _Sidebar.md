@@ -4,7 +4,7 @@
   * [[Designing]] ([[tools|Design tools]])
   * [[Coding]] ([[tools|Dev tools]])
   * [[Testing]] ([[tools|Test tools]])
-* External software
+* [[External software]]
   * [[Docs and support]]
   * [[Licensing]]
   * [[Risks and defects]]
