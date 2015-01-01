@@ -9,7 +9,9 @@
   * Comments (ex: "//Drawing a box..")
   * Subcomments (ex: "..drawing a line")
   * **Code**
-4. Manual test
+4. Debugging (even if ok)
+  * print variables
+  * Debugger
   * If fail: Iterate steps 2 - 4
 5. Refactor (iterate [3])
   * Rewrite into smaller methods for reusability?
