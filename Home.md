@@ -6,7 +6,7 @@ Tech design | Active | [link]() | [link](https://github.com/EmpathyApp/EmpathyAp
 Documentation | Active | [link]() | [link](https://github.com/EmpathyApp/EmpathyApp/labels/documentation)
 Construction | Active | [link]() | [link](https://github.com/EmpathyApp/EmpathyApp/labels/construction)
 Testing | | [link]() | [link](https://github.com/EmpathyApp/EmpathyApp/labels/testing) | [bug report](https://github.com/EmpathyApp/EmpathyApp/wiki/Bug-reporting-template/_edit)
-Bug fixing | | [link]() | [link](https://github.com/EmpathyApp/EmpathyApp/labels/bug) | []()
+Bug fixing | | [link]() | [link](https://github.com/EmpathyApp/EmpathyApp/labels/bug) | [problem solving](https://github.com/EmpathyApp/EmpathyApp/wiki/Problem-solving-template/_edit)
 Deployment | 
 Maintenance |
 
