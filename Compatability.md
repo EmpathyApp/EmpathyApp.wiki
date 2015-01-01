@@ -1,9 +1,8 @@
-
-Very good page for finding info about web compatability: [link](http://caniuse.com/)
+Very good page for finding info about web compatability: **[link](http://caniuse.com/)**
 
 Some considerations:
-* Browser (extra important: mobile?)
-* OS (extra important: mobile?)
+* Browser (extra important: mobile)
+* OS (extra important: mobile)
 
 Software or library | Incompatabilities | Notes
 --- | --- | ---
