@@ -3,7 +3,6 @@
 * [[Process]]
   * [[Designing]] ([[tools|Design tools]])
   * [[Coding]] ([[tools|Dev tools]])
-  * [[Testing]] ([[tools|Test tools]])
 * [[External software]]
   * [[Risks and defects]]
 * Checklists/templates
