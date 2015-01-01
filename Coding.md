@@ -4,14 +4,17 @@
 
 #### Pomodoro
 
-### Pseudocode programming process (PPP)
-
 ### [[Dev tools]]
 
-### Naming variables and functions/methods
-Prefix, suffix
+### Comments formatting
+* Using PPP (Pseudocode programming process)
+
+### Coding standard
+* Naming system
+  * using suffix to indicate type (important for loosly typed languages)
+  * using prefix to indicate scope
 
 ### Code review
-* Running [JSHint](http://jshint.com/)/[JSLint](http://www.jslint.com/)
+* Running [JSHint](http://jshint.com/) or [JSLint](http://www.jslint.com/)
 * Security (esp for php)
 * Error handling
