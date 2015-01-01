@@ -2,7 +2,7 @@
   * Writing the problem down
   * Dividing the problem into smaller steps
 2. Research
-  * Other solutions
+  * Finding other solutions
     * Finding two or more examples doing what we are interested in. *Reading* code
   * Official documentation
 3. Pseudocode Programming Process
