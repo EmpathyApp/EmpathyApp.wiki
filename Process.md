@@ -10,7 +10,7 @@
   * Usability
 * Debugging
 * Deployment
-  * Release [ex](http://www.construx.com/Sample_Release_Checklist/)
+  * Release ([ex](http://www.construx.com/Sample_Release_Checklist/))
 * Maintenance
 
 #### Wikipedia
