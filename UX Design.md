@@ -1,4 +1,6 @@
-
+### Considerations
+* Mobile-friendly
+* Onboarding (first-use) experience
 
 ### Tools & resources
 * Media resources for free (libre) projects
