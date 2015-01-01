@@ -1,5 +1,4 @@
 ##### Traditional software development ⚛
-* [Software development](http://en.wikipedia.org/wiki/Software_development)
 * [Software development process](http://en.wikipedia.org/wiki/Software_development_process)
 * [Lightweight](http://en.wikipedia.org/wiki/Lightweight_methodology)
 * [Code & fix ("Cowboy coding")](http://en.wikipedia.org/wiki/Cowboy_coding)
