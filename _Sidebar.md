@@ -5,10 +5,7 @@
   * [[Coding]] ([[tools|Dev tools]])
   * [[Testing]] ([[tools|Test tools]])
 * [[External software]]
-  * [[Docs and support]]
-  * [[Licensing]]
   * [[Risks and defects]]
-  * [[Compatability]]
 * Checklists/templates
   * [[Development|Development checklist]]
   * [[Problem solving|Problem solving template]]
