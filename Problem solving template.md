@@ -1,18 +1,17 @@
 1. Title
-
 2. Description
-
 3. Log
     ```
-    logcat output here
+    logcat_output_here
     ```
-4. Research
-  * Book references
+4. Direct research
   * Searching the web - Considering search terms
-    * _link1
+    * link_1_here
   * Documentation [link](https://github.com/EmpathyApp/EmpathyApp/wiki/External-software)
+  * Book references
+5. Slow research
   * Send email to support [link](https://github.com/EmpathyApp/EmpathyApp/wiki/External-software)
   * Posting on stackoverflow
-5. Listing approaches for solving
-  * _approach1
-6. Go back to [[construction|https://github.com/EmpathyApp/EmpathyApp/wiki/Development-checklist)]], step 3: PPP
+6. Listing approaches for solving
+  * approach_1_here
+7. Go back to [[construction|https://github.com/EmpathyApp/EmpathyApp/wiki/Development-checklist)]], step 3: PPP
