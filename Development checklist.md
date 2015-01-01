@@ -1,8 +1,10 @@
 1. Specifying the problem
   * Writing the problem down
   * Dividing the problem into smaller steps
-2. Research into other solutions
-  * Finding two or more examples doing what we are interested in. *Reading* code
+2. Research
+  * Other solutions
+    * Finding two or more examples doing what we are interested in. *Reading* code
+  * Official documentation
 3. Pseudocode Programming Process
   * Comments (ex: "//Drawing a box..")
   * Subcomments (ex: "..drawing a line")
