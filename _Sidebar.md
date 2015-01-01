@@ -8,6 +8,5 @@
 * Checklists/templates
   * [[Development|Development checklist]]
   * [[Problem solving|Problem solving template]]
-  * Documentation
   * [[Bug reporting|Bug reporting checklist]]
   * [Release](http://www.construx.com/Sample_Release_Checklist/)
