@@ -1,4 +1,4 @@
-***NOTE: This page is intentionally shown in edit mode when linked from the sidebar so that you can copy and paste this template when filing a bug report***
+***NOTE: This page is intentionally shown in edit mode when linked from the main page so that you can copy and paste this template when filing a bug report***
 
 
 ##### Title
