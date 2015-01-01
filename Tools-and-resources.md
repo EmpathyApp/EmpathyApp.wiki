@@ -1,12 +1,28 @@
 #### UX design
-* Media resources for free (libre) projects
+* Media resources for free (libre) projects:
   * [Creative commons search](http://search.creativecommons.org/)
-* Prototyping
+* Prototyping:
   * [Evolus Pencil](http://pencil.evolus.vn/)
-* Vector-based graphics
+* Vector-based graphics:
   * [inkscape](https://inkscape.org/en/)
-* Bitmap graphics
+* Bitmap graphics:
   * [gimp](http://www.gimp.org/)
-* Interactive graphic programming libraries
+* Interactive graphic programming libraries:
   * raphael
   * html5 canvas
+
+#### Construction
+* Debugging:
+  * Javascript:
+    * Firebug
+  * php ([article](http://www.leaseweblabs.com/2014/04/10-developer-tools-install-ubuntu-14-04/)):
+    * Firephp
+    * XDebug
+* IDE/text:
+  * [jsfiddle](http://jsfiddle.net/)
+  * Aptana Studio
+  * Genie
+* Remote access:
+  * putty
+  * filezilla
+  * gFTP
