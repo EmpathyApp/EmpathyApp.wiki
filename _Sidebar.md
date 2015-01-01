@@ -5,5 +5,5 @@
 * Checklists/templates
   * [[Construction|Construction checklist]]
   * [[Problem solving|Problem solving template]]
-  * [[Bug reporting|Bug reporting checklist]]
+  * [[Bug reporting|https://github.com/EmpathyApp/EmpathyApp/wiki/Bug-reporting-template/_edit]]
 * [[Tools and resources]]
