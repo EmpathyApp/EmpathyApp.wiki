@@ -1,4 +1,4 @@
-Area | Documentation | Support | License | [Compat](http://caniuse.com/)
+Area | Documentation | Support | License | Compat [link](http://caniuse.com/)
 --- | --- | --- | --- | ---
 Hosting (arvixe?) | 
 php |
