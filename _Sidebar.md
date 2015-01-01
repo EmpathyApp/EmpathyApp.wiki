@@ -1,8 +1,8 @@
 * [Home](https://github.com/EmpathyApp/EmpathyApp/wiki)
 * [[Test protocol]]
 * [[Process]]
-  * [[UX Design]]
-  * [[Construction]]
+  * >> [[UX Design]]
+  * > [[Construction]]
 * [[External software]]
   * [[Risks and defects]]
 * Checklists/templates
