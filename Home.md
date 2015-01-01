@@ -1,3 +1,5 @@
+Welcome! The table below shows various software activities and their status in our project and also contains useful links
+
 Activity | Status | wikipedia | Open issues | Templates/Checklists
 --- | --- | --- | --- | ---
 Requirements | ? | [link]() |
