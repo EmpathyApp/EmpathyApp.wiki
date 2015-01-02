@@ -27,10 +27,11 @@ All issue labels that don't have a prefix sign are mapped to the table above, th
 
 
 What are the team members up to?:
-Person | Assigned issues | Personal todo list
---- | --- | ---
-SunyataZero (Tord) | - | -
-Peijman | - | -
+
+Person | Personal todo list | Assigned issues | Profile
+--- | --- | --- | ---
+SunyataZero (Tord) | [☆☆☆](https://github.com/EmpathyApp/EmpathyApp/issues/23) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/SunyataZero) | [link](https://github.com/SunyataZero)
+Peijman | - | - | -
 
 
 Want to help out? Check these issue listings:
