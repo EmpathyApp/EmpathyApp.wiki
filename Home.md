@@ -30,7 +30,7 @@ What are the team members up to?:
 
 Person | Personal todo list | Assigned issues | Profile
 --- | --- | --- | ---
-SunyataZero (Tord) | [☆☆☆](https://github.com/EmpathyApp/EmpathyApp/issues/23) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/SunyataZero) | [link](https://github.com/SunyataZero)
+SunyataZero (Tord) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/23) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/SunyataZero) | [link](https://github.com/SunyataZero)
 Peijman | - | - | -
 
 
