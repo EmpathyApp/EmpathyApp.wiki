@@ -27,7 +27,7 @@ All issue labels that don't have a prefix sign are mapped to the table above, th
 [_question](https://github.com/EmpathyApp/EmpathyApp/labels/_question)
 
 
-##### What are the team members up to?
+#### What are the team members up to?
 
 Person | Personal todo list | Assigned issues | Profile
 --- | --- | --- | ---
