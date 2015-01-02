@@ -8,13 +8,9 @@ Otherwise the investigator may need to do some of the bug reporting steps hersel
 
 #### Direct research
 
-##### Search
-Search terms uniquely describing the problem:
-* 
-
-Pages from search results | Book references | Official documentation [link](https://github.com/EmpathyApp/EmpathyApp/wiki/External-software)
---- | --- | ---
-1, 2, 3 | bwawwp p.396 | 1, 2 |
+Google | [Searchcode](https://searchcode.com/) | Book references | [Official documentation](https://github.com/EmpathyApp/EmpathyApp/wiki/External-software)
+--- | --- | --- | ---
+Search terms, results | Search terms, results | 1, 2 |
 
 #### Slow research
 
