@@ -1,3 +1,4 @@
+#### What is happening in the project?
 Welcome! The table below shows various software activities and their status in our project and also contains useful links
 
 Activity | Status | wikipedia | Open issues | Templates/Checklists
@@ -26,16 +27,14 @@ All issue labels that don't have a prefix sign are mapped to the table above, th
 [_question](https://github.com/EmpathyApp/EmpathyApp/labels/_question)
 
 
-What are the team members up to?:
+##### What are the team members up to?
 
 Person | Personal todo list | Assigned issues | Profile
 --- | --- | --- | ---
 SunyataZero (Tord) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/23) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/SunyataZero) | [link](https://github.com/SunyataZero)
 Peijman | - | - | -
 
-
-Want to help out? Check these issue listings:
-_help wanted, 
-
+#### Want to help out?
+Check this issue listing: [_help wanted](https://github.com/EmpathyApp/EmpathyApp/issues?q=is%3Aopen+label%3A%22_help+wanted%22+no%3Aassignee)
 
 Remember: Don’t do anything that isn’t play❣
