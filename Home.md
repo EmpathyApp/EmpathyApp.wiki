@@ -7,7 +7,7 @@ UX design | Active | [link](http://en.wikipedia.org/wiki/User_experience_design)
 Tech design | Active | [link](http://en.wikipedia.org/wiki/Software_design) | [link](https://github.com/EmpathyApp/EmpathyApp/labels/tech%20design)
 Construction | Active | [link](http://en.wikipedia.org/wiki/Software_construction) | [link](https://github.com/EmpathyApp/EmpathyApp/labels/construction) | [link](https://github.com/EmpathyApp/EmpathyApp/wiki/Construction-checklist)
 Testing | Not started | [link](http://en.wikipedia.org/wiki/Software_testing) | [link](https://github.com/EmpathyApp/EmpathyApp/labels/testing) | [bug report](https://github.com/EmpathyApp/EmpathyApp/wiki/Bug-reporting-template/_edit)
-Deployment | Not started | [link](http://en.wikipedia.org/wiki/Software_deployment)
+Deployment | Not started | [link](http://en.wikipedia.org/wiki/Software_deployment) |  | [release](Release checklist)
 Maintenance | Not started | [link](http://en.wikipedia.org/wiki/Software_maintenance)
 
 
