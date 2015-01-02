@@ -25,4 +25,16 @@ All issue labels that don't have a prefix sign are mapped to the table above, th
 [_help wanted](https://github.com/EmpathyApp/EmpathyApp/labels/_help%20wanted), 
 [_question](https://github.com/EmpathyApp/EmpathyApp/labels/_question)
 
+
+What are the team members up to?:
+Person | Assigned issues | Personal todo list
+--- | --- | ---
+SunyataZero (Tord) | - | -
+Peijman | - | -
+
+
+Want to help out? Check these issue listings:
+_help wanted, 
+
+
 Remember: Don’t do anything that isn’t play❣
