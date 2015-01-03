@@ -36,6 +36,6 @@ sebaste | - | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/se
 Peijman | - | - | -
 
 #### Want to help out?
-Some help [[Getting started]]
+Some help [[Getting started]], also if you know of anyone else who could be interested please send them this ad: [[Empathy-App-looking-for-web-development-volunteers!]]
 
 Remember: Don’t do anything that isn’t play❣
