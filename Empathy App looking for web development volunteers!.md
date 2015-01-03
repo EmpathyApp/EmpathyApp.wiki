@@ -1,8 +1,9 @@
 Hi!
+
 We are looking for people with server-side experience or interest (please see skill details below) who want to be part of this free open source project
 
 ##### What the project does
-The Empathy App project will connect trained empathizers via a webpage and/or smartphone to people in need of empathy.
+The Empathy App project will connect trained empathizers via a webpage and/or smartphone to people in need of empathy
 
 ##### Project status
 Please see our github wiki
@@ -23,30 +24,24 @@ http://ihavearrived.org/
 Mica & Peijman
 Have a background in Nonviolent Communication (NVC) and in the peace movement
 http://www.emergencypeaceteams.org/
-People we are looking for
 
+##### People we are looking for
 We are looking for people who have knowledge in or interest to learn about several of these areas (the numbers show the importance):
-[4] php
-[3] other server-side language
-[2] Javascript
-[1] CMS (wordpress or drupal)
-[1] Testing
-[1] Documentation
+* [4] php
+* [3] other server-side language
+* [2] Javascript
+* [1] CMS (wordpress or drupal)
+* [1] Testing
+* [1] Documentation
 
 We would like to find people who when adding up the numbers above have five or more
 
 ##### Time
 We are looking for people who are able to spend 5 hours per week or more for at least two months, with more time spent initially to get the project going
-Contact information for follow up
 
-tord.dellsen@gmail.com
-or
-empathyapp@gmail.com
+##### Contact information for follow up
+tord(dot)dellsen(at)gmail.com or empathyapp(at)gmail.com
 
 Kind Regards,
+
 Tord
-
-
-We are looking for help from people with experience in these areas:
-* web developers (php, javascript)
-* people who have knowledge about twilio, phono or similar software
