@@ -1,5 +1,4 @@
-
-*Cost-free Book about free open source projects:* [link](http://producingoss.com/)
+*Free and Cost-free Book about free open source projects:* [link](http://producingoss.com/)
 
 ##### Web development and design
 * [web development](http://en.wikipedia.org/wiki/Web_development)
