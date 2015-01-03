@@ -32,10 +32,10 @@ All issue labels that don't have a prefix sign are mapped to the table above, th
 Person | Personal todo list | Assigned issues | Profile
 --- | --- | --- | ---
 SunyataZero (Tord) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/23) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/SunyataZero) | [link](https://github.com/SunyataZero)
-sebaste | - | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/SunyataZero) | [link](https://github.com/sebaste)
+sebaste | - | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/sebaste) | [link](https://github.com/sebaste)
 Peijman | - | - | -
 
 #### Want to help out?
-Check this issue listing: [_help wanted](https://github.com/EmpathyApp/EmpathyApp/issues?q=is%3Aopen+label%3A%22_help+wanted%22+no%3Aassignee) or contact tord(dot)dellsen(at)gmail(dot)com or empathyapp(at)gmail(dot)com
+Some help [[Getting started]]
 
 Remember: Don’t do anything that isn’t play❣
