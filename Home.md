@@ -32,6 +32,7 @@ All issue labels that don't have a prefix sign are mapped to the table above, th
 Person | Personal todo list | Assigned issues | Profile
 --- | --- | --- | ---
 SunyataZero (Tord) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/23) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/SunyataZero) | [link](https://github.com/SunyataZero)
+sebaste | - | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/SunyataZero) | [link](https://github.com/sebaste)
 Peijman | - | - | -
 
 #### Want to help out?
