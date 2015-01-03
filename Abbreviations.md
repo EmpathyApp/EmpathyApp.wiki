@@ -9,4 +9,5 @@ php | | server-side programming language
 tc | test case |
 dev | development
 ux | user experience
+wp | wordpress |
 
