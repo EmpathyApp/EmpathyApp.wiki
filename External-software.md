@@ -2,6 +2,7 @@ Area | Documentation | Support | License | Compat [link](http://caniuse.com/)
 --- | --- | --- | --- | ---
 Hosting (arvixe?) | 
 php |
+MCrypt php plugin |
 stripe | [client](https://stripe.com/docs/checkout#integration-custom), [server](https://stripe.com/docs/checkout/guides/php), [examples](https://stripe.com/docs/examples) | [link](https://support.stripe.com/), [SO](http://stackoverflow.com/questions/tagged/stripe-payments) | "First off I wanted to say that there is no need to provide attribution with any of our example code for our documentation but these are pretty basic and you might want to improve them to properly handle errors for example." (email from Remi J. at stripe's support)
 Javascript | | | | [link](http://kangax.github.io/compat-table/es5/)
 jQuery | | [SO](http://stackoverflow.com/questions/tagged/jquery) | [Link](https://jquery.org/license/) | [Link](http://jquery.com/browser-support/)
