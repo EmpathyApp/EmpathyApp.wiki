@@ -22,6 +22,7 @@
   * [jsfiddle](http://jsfiddle.net/)
   * Aptana Studio
   * Genie
+  * netbeans
 * Remote access:
   * putty
   * filezilla
