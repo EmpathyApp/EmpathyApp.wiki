@@ -5,10 +5,14 @@ Risk/Defect | Area | Notes
 skype status not supported officially | skype |
 skype status differs between platforms | skype | only when the other side is logged in on multiple devices?
 [Server limitations](https://support.arvixe.com/index.php?/Knowledgebase/Article/View/289/4/linux-hosting-resource-limits) | Hosting (arvixe) | For example the outbound emails are limited to 200-300 per hour (according to the support). Server limitations can probably be solved by upgrading to a more expensive plan
-Scaling with number of active users | Wordpress, hosting (arvixe) | See p251 in "Building Web Apps with Wordpress"
+**Scaling with number of active users** | Wordpress, hosting (arvixe) | See p251 in "Building Web Apps with Wordpress"
 Problems when creating a custom php.ini from cPanel | Hosting (arvixe) | This may be necessary if we want to upload files larger than 2MB or if we want to disable "magic quotes"
 File and dir permissions for enabling upload | Hosting (arvixe) |
 Automated emails not sent | Arvixe | Automated emails were caught in an *outbound* spam filter, this has now been fixed by arvixe but of course *could happen again* if we create a new hosting account
 regex fetching data from website with regex | php | "What ever you do: Don't use regular expressions to parse HTML or bad things will happen. Use a parser instead." [link](http://stackoverflow.com/questions/2019892/extract-data-from-website-via-php)
 problems with xdebug on arvixe/remote? | arvixe | One arvixe support person says that they ["strongly recommend"](http://forum.arvixe.com/smf/general/xdebug/) not to use their server for debugging
+
+
+
+limitiation in nr of empathizers in neat skype status?
 
