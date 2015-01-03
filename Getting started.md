@@ -1,4 +1,4 @@
-* Please contact SunyataZero (Tord) who is volunteer coordinator for Empathy App
+* Please contact SunyataZero (Tord) who is volunteer coordinator for Empathy App to be added as a contributor
   * tord(dot)dellsen(at)gmail(dot)com
   * alternatively through skype: tord_dellsen
 * Check out the wiki's [[Home]] page
