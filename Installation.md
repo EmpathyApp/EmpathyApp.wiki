@@ -2,6 +2,12 @@
 * LAMP stack
 Set php version to 5.5
 
+* Install composer
+
+* Install stripe lib
+  * add to composer
+  * include lib file (do we need to add to composer also??)
+
 * Install Wordpress
 
 * Install Ninja forms
@@ -12,6 +18,14 @@ Set php version to 5.5
 
 ### File structure
 
+
+##### Javascript
+`/plugin/js/`
+`frontend-_____.js`
+
+##### php
+`/plugin/`
+`empathy_app.php`
 
 
 
