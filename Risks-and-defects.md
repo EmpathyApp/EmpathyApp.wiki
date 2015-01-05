@@ -1,12 +1,13 @@
 This list is used for risks external to our own application but that can effect our application. Please use strikethrough (double tildes on each side) for resolved issues
 
-Risk/Defect | Area | Notes
+Risk/Defect | Area | Notes/Workaround
 --- | --- | ---
 **skype status not supported officially** | skype |
 skype status differs between platforms | skype | only when the other side is logged in on multiple devices?
 [Server limitations](https://support.arvixe.com/index.php?/Knowledgebase/Article/View/289/4/linux-hosting-resource-limits) | Hosting (arvixe) | For example the outbound emails are limited to 200-300 per hour (according to the support). Server limitations can probably be solved by upgrading to a more expensive plan
 skype ms accounts does not work? |
 skype ms accounts cannot be verified? |
+"Metro" version of skype on win8 does not give status | skype | Use "desktop" Skype app version instead of "Metro" version
 **Scaling with number of active users** | Wordpress, hosting (arvixe) | See p251 in "Building Web Apps with Wordpress"
 Problems when creating a custom php.ini from cPanel | Hosting (arvixe) | This may be necessary if we want to upload files larger than 2MB or if we want to disable "magic quotes"
 File and dir permissions for enabling upload | WP / Hosting (arvixe) |
