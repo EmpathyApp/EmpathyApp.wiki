@@ -26,7 +26,7 @@ Have a background in Nonviolent Communication (NVC) and in the peace movement
 http://www.emergencypeaceteams.org/
 
 ##### People we are looking for
-We are looking for people who have knowledge in or interest to learn about several of these areas (the numbers show the importance):
+We are looking for people who have knowledge in *or interest to learn* about several of these areas (the numbers show the importance):
 * [4] php
 * [3] other server-side language
 * [2] Javascript
