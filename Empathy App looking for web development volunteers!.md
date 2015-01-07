@@ -36,9 +36,6 @@ We are looking for people who have knowledge in *or interest to learn* about sev
 
 We would like to find people who when adding up the numbers above have five or more
 
-##### Time
-We are looking for people who are able to spend 5 hours per week or more for at least two months, with more time spent initially to get the project going
-
 ##### Contact information for follow up
 tord(dot)dellsen(at)gmail.com or empathyapp(at)gmail.com
 
