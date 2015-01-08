@@ -23,7 +23,7 @@ Documentation | [link](http://en.wikipedia.org/wiki/Software_documentation) | [l
 All issue labels that don't have a prefix sign are mapped to the table above, the others are:
 **[_priority](https://github.com/EmpathyApp/EmpathyApp/labels/_priority)**, 
 [_code quality](https://github.com/EmpathyApp/EmpathyApp/labels/_code%20quality), 
-[_help wanted](https://github.com/EmpathyApp/EmpathyApp/labels/_help%20wanted), 
+[_security](https://github.com/EmpathyApp/EmpathyApp/labels/_security), 
 [_question](https://github.com/EmpathyApp/EmpathyApp/labels/_question)
 
 
@@ -31,7 +31,7 @@ All issue labels that don't have a prefix sign are mapped to the table above, th
 
 Person | Personal todo | Assigned issues | Profile | Timezone | Functions | Contact
 --- | --- | --- | --- | --- | --- | ---
-SunyataZero (Tord) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/23) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/SunyataZero) | [link](https://github.com/SunyataZero) | GMT+1 | Documentation, Volonteer coordination, Programming php+js
+SunyataZero (Tord) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/23) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/SunyataZero) | [link](https://github.com/SunyataZero) | GMT+1 | Documentation, Volonteer coordination, Programming php+js | tord(dot)dellsen(at)gmail(dot)com
 sebaste | - | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/sebaste) | [link](https://github.com/sebaste) | GMT+1 | Code review php+js
 Peijman | - | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/Peijman) | [link](https://github.com/Peijman) | GMT-8 | CEO, ux design
 
