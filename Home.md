@@ -29,9 +29,9 @@ All issue labels that don't have a prefix sign are mapped to the table above, th
 
 #### What are the team members up to?
 
-Person | Personal todo list | Assigned issues | Profile
---- | --- | --- | ---
-SunyataZero (Tord) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/23) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/SunyataZero) | [link](https://github.com/SunyataZero)
+Person | Personal todo list | Assigned issues | Profile | Timezone | Functions
+--- | --- | --- | --- | --- | ---
+SunyataZero (Tord) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/23) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/SunyataZero) | [link](https://github.com/SunyataZero) | GMT+1 | Documentation, Volonteer coordination, Programming php, js
 sebaste | - | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/sebaste) | [link](https://github.com/sebaste)
 Peijman | - | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/Peijman) | [link](https://github.com/Peijman)
 
