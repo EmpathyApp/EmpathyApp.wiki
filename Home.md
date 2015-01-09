@@ -29,11 +29,12 @@ All issue labels that don't have a prefix sign are mapped to the table above, th
 
 #### What are the team members up to?
 
-Person | Personal todo | Assigned issues | Profile | Timezone | Functions | Contact
+Person | Personal todo | Assigned issues | Profile | Timezone | Functions
 --- | --- | --- | --- | --- | --- | ---
-SunyataZero (Tord) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/23) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/SunyataZero) | [link](https://github.com/SunyataZero) | GMT+1 | Documentation, Volonteer coordination, Programming php+js | tord(dot)dellsen(at)gmail(dot)com
+SunyataZero (Tord) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/23) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/SunyataZero) | [link](https://github.com/SunyataZero) | GMT+1 | Documentation, Volonteer coordination, Programming php+js
 sebaste | - | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/sebaste) | [link](https://github.com/sebaste) | GMT+1 | Code review php+js
 Peijman | - | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/Peijman) | [link](https://github.com/Peijman) | GMT-8 | CEO, ux design
+Prashanth | - | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/Peijman) | [link](https://github.com/prashanthr) | GMT-6 |
 
 #### Want to help out?
 Some help [[Getting started]], also if you know of anyone else who could be interested please send them this ad: [[Empathy-App-looking-for-web-development-volunteers!]]
