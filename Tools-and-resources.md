@@ -15,9 +15,8 @@
 * Debugging:
   * Javascript:
     * Firebug
-  * php ([article](http://www.leaseweblabs.com/2014/04/10-developer-tools-install-ubuntu-14-04/)):
-    * Firephp
-    * XDebug
+  * link: [[PHP debugging]]
+    * [article](http://www.leaseweblabs.com/2014/04/10-developer-tools-install-ubuntu-14-04/)
 * IDE/text:
   * [jsfiddle](http://jsfiddle.net/)
   * Aptana Studio
