@@ -15,7 +15,7 @@ Automated emails not sent | Arvixe | Automated emails were caught in an *outboun
 fetching data from website with regex | php | "What ever you do: Don't use regular expressions to parse HTML or bad things will happen. Use a parser instead." [link](http://stackoverflow.com/questions/2019892/extract-data-from-website-via-php)
 problems with xdebug on arvixe/remote? | arvixe | One arvixe support person says that they ["strongly recommend"](http://forum.arvixe.com/smf/general/xdebug/) not to use their server for debugging
 **php injection** | |
-
+One extra db row for each form submit | Ninja forms | Because of this we are making our own forms (at the time of writing)
 
 
 limitiation in nr of empathizers in neat skype status?
