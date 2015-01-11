@@ -37,6 +37,8 @@ Peijman | - | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/Pe
 Prashanth | - | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/Peijman) | [link](https://github.com/prashanthr) | GMT-6 |
 
 #### Want to help out?
-Some help [[Getting started]], also if you know of anyone else who could be interested please send them this ad: [[Empathy-App-looking-for-web-development-volunteers!]]
+* Some help [[Getting started]]
+* A tech-oriented intro can be found in the [readme file](https://github.com/EmpathyApp/EmpathyApp/blob/master/README.md)
+* If you know of anyone else who could be interested please send them this ad: [[Empathy-App-looking-for-web-development-volunteers!]]
 
 Remember: Don’t do anything that isn’t play❣
