@@ -1,9 +1,10 @@
 #### Setup
-1. Create a skype account (don't use an ms account)
+1. Download skype
+  1. If you have windows 8: Choose the "desktop app" version and not the "metro" version (otherwise your status will not be shown to the callers)
+2. Create a skype account (don't use an ms account)
   1. Set the user name to empathizer_firstname, for example: empathier_tord
   2. Give an email address that you check often and that will not change
-2. Download skype
-  1. If you have windows 8: Choose the "desktop app" version and not the "metro" version (otherwise your status will not be shown to the callers)
+3. Go into skype options, then privacy and choose "allow my status to be shown on the web"
 
 #### Using skype
 ##### Checking in and out
@@ -17,6 +18,7 @@
 * After the call: Collect call info (skype name and the call length in minutes) and enter these into this form: [Empathizer email form](http://empathy.ihavearrived.org/wp/home/empathizer-email-form/). ??? You can also find this form via the home page ??? Fill in the details and click to send an email to the caller with a link to a donation page
 
 ##### More
+
 ###### Letting another empathizer get before you in the call queue
 * Set the skype status to "away"
 
