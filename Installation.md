@@ -1,7 +1,0 @@
-
-* LAMP stack
-* Install Wordpress
-
-
-
-
