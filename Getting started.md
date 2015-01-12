@@ -1,3 +1,6 @@
+To be added as a contributor, please contact SunyataZero (Tord) who is volunteer coordinator for Empathy App at tord(dot)dellsen(at)gmail(dot)com (alternatively through skype: tord_dellsen)
+
+
 #### How do I get an overview of the project?
 
 * Check out the wiki's [[Home]] page
@@ -8,9 +11,6 @@
 
 #### What can I do to make helping out easier?
 
-* Please contact SunyataZero (Tord) who is volunteer coordinator for Empathy App to be added as a contributor
-  * tord(dot)dellsen(at)gmail(dot)com
-  * alternatively through skype: tord_dellsen
 * Create a checklist todo task *for personal todos*
   * close it
   * create a link to it so you can refer to it later on
