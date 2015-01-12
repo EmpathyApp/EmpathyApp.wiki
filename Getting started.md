@@ -10,3 +10,4 @@
 * Take one of the [unassigned issues](https://github.com/EmpathyApp/EmpathyApp/issues?q=is%3Aopen+is%3Aissue+no%3Aassignee)
 * Use templates / checklists when working (found in one of the columns on the wiki's [[Home]] page)
 * If you like, order [this book](http://shop.oreilly.com/product/0636920029380.do) about building web apps with wordpress as a platform
+* Check out this [[Interactive overview]] (please contact SunyataZero(Tord) for admin access to a wp installation)
