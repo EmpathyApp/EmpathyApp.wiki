@@ -29,9 +29,9 @@ All issue labels that don't have a prefix sign are mapped to the table above, th
 
 #### What are the team members up to?
 
-Person | Personal todo | Assigned issues | Profile | Timezone | Functions
+Person | Personal todo | Assigned issues | Profile | Timezone | Cares for
 --- | --- | --- | --- | --- | --- | ---
-SunyataZero (Tord) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/23) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/SunyataZero) | [link](https://github.com/SunyataZero) | GMT+1 | Documentation, Volunteer coordination, Programming php+js
+SunyataZero (Tord) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/23) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/SunyataZero) | [link](https://github.com/SunyataZero) | GMT+1 | Volunteer coordination, Documentation, programming
 sebaste | - | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/sebaste) | [link](https://github.com/sebaste) | GMT+1 | Code review php+js
 Peijman | - | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/Peijman) | [link](https://github.com/Peijman) | GMT-8 | CEO, ux design
 Prashanth | - | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/Peijman) | [link](https://github.com/prashanthr) | GMT-6 | Volunteer, Programming php+js, Code Reviews
