@@ -1,5 +1,4 @@
-
-Run through smoke test
+For a graphical overview, please scroll to the bottom of this text
 
 
 ### Prerequisites
@@ -67,3 +66,10 @@ http://kuanyin.ihavearrived.org/
   4. press the pay button
 
 12. verify that the text says you have paid the expected amount
+
+
+### Graphical overview
+
+![Before call](https://cloud.githubusercontent.com/assets/10245688/5697024/e43f9c26-99e4-11e4-9060-9edaf79a66dd.jpg)
+
+![After call](https://cloud.githubusercontent.com/assets/10245688/5697023/e3815e96-99e4-11e4-94db-98df20afe3a4.jpg)
