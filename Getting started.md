@@ -2,6 +2,7 @@
   * tord(dot)dellsen(at)gmail(dot)com
   * alternatively through skype: tord_dellsen
 * Check out the wiki's [[Home]] page
+* A tech-oriented intro can be found in the [readme file](https://github.com/EmpathyApp/EmpathyApp/blob/master/README.md)
 * Create a checklist todo task *for personal todos*
   * close it
   * create a link to it so you can refer to it later on
