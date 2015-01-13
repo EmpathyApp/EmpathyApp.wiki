@@ -75,6 +75,5 @@ Donation sent | Doesn't need to be changed | [ea_donation_sent]
 
 ### Remote access
 
-* admin login
-* ftp connection
-  Please ask SunyataZero about this
+* admin login (that you set when installing)
+* ftp connection (Please ask SunyataZero about this)
