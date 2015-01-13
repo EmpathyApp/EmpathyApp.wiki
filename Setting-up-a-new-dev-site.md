@@ -85,11 +85,22 @@ Donation sent | Doesn't need to be changed | [ea_donation_sent]
 (Don't forget to save & publish)
 
 
-### Remote access
+### Uploading the EmpathyApp plugin
 
-* admin login (that you set when installing)
-  * if you didn't install yourself, ask the person who installed wp to create an account
+Prerequisites: ftp account
 
-  (This can be done by going to Users -> Add new, and then choosing role: admin, and activate the checkbox "email password to new user")
+1. Upload all files (if you are using Netbeans (or probably many other IDEs) this can be done from there
 
-* ftp connection (Please ask SunyataZero about this)
+2. Go to the wp admin area, then choose Plugins, and activate
+
+  If there are problems with any of these two steps (often is unforturnately):
+  1. Upload the plugin source again (some directories may not have been created)
+  2. Refresh the plugin page and try activating the plugin again
+
+***
+
+#### Appendix A: Creating new users
+
+This can be done by going to Users -> Add new, and then choosing role: admin, and activate the checkbox "email password to new user"
+
+If you didn't install yourself, ask the person who installed wp to create an admin account
