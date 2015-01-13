@@ -1,77 +1,80 @@
 
-#### softaculous
-use a descriptive name for the db
-in directory: remove "wp" from the path so this field is empty (important!)
-all email fields: use your own email
+### Wordpress installation
 
-save login name and password
-save all info that came in the email
+Prerequisites: Access to cPanel (at arvixe) needed
+
+1. Login in with cPanel
+
+2. search for "softaculous" and click this icon
+
+3. find wordpress and click "install"
+
+4. wordpress install settings:
+  * use a descriptive name for the db (preferrable the same name as the subdomain, but only 7 characters are allowed)
+  * "in directory": remove "wp" from the path so this field is empty (this is important!)
+  * for all email fields: use your own email
+
+  After the install is done don't forget to save login name and password plus all info that came in the email
 
 
-## Wordpress setup
+### Wordpress setup
 
-Assuming that we start at
-http://{domain_name}/wp-admin/
+Prerequisites: The neat skype status v2/pro file
+
+For the changes in this part we are assuming that we start from the admin panel http://{domain_name}/wp-admin/
 
 Don't forget to save changes to settings!
 
 
-#### plugins
+#### Plugins
 
-install "posts 2 posts" by searching for the plugin under "add plugins"
-(no config needed)
+##### p2p
+
+Install "posts 2 posts" by searching for the plugin under "add plugins"
+
+##### Neat skype status pro/v2
+
+Install neat skype status pro/v2 *from file* (ask SunyataZero if you don't have this)
+
+#### Settings
+
+1. settings -> neat skype status pro
+  * Visible name: set to "empathizer!" ("Call " will be prepended to the name)
+  * activate "initial check"
+
+2. settings -> permalink settings
+  * Choose "Post name"
+
+3. settings -> discussion
+  * Uncheck "Allow people to post comments on new articles"
 
 
-install neat skype status pro/v2 *from file* (ask SunyataZero if you don't have this)
-
-settings -> neat skype status pro
-* Visible name: set to "empathizer!" ("Call " will be prepended to the name)
-* activate "initial check"
-
-
-Changing the names of the web pages
-settings -> permalink settings ->
-Post name
-
-settings -> discussion
-Uncheck "Allow people to post comments on new articles"
-
+#### Adding the pages
 
 Pages -> Add new
 
-Title: "Home"
-edit permalink: [nothing]
-Shorcode: [skype skypenames="echo123, tord_dellsen, infinitytaal, empathizer_tord"]
-
-Title: "Email form"
-Shortcode: [ea_email_form]
-
-Title: "Email sent"
-Shortcode: [ea_email_sent]
-
-Title: "Donation form"
-Shortcode: [ea_donation_form]
-
-Title: "Donation sent"
-Shortcode: [ea_donation_sent]
+Title | Permalink | Shortcode (enter into page body after switching to "text" mode)
+--- | --- | ---
+Home | Clear this field | [skype skypenames="echo123, tord_dellsen, infinitytaal, empathizer_tord"]
+Email form | Doesn't need to be changed | [ea_email_form]
+Email sent | Doesn't need to be changed | [ea_email_sent]
+Donation form | Doesn't need to be changed | [ea_donation_form]
+Donation sent | Doesn't need to be changed | [ea_donation_sent]
 
 
-####
-Appearance -> Customize -> Static front page -> A static page -> Front page -> Home
+#### Customizing the appearance
 
-Appearance -> Customize -> Widgets
-Remove everything except for "meta"
-Add "Pages", sort by page id
-"save & publish"
+1. Appearance -> Customize -> Static front page -> A static page -> Front page -> Home
 
+2. Appearance -> Customize -> Widgets
+  * Remove everything except for "meta"
+  * Add "Pages", sort by page id
 
-
-
+(Don't forget to save & publish)
 
 
-admin login
+### Remote access
 
-
-ftp connection
-
-
+* admin login
+* ftp connection
+  Please ask SunyataZero about this
