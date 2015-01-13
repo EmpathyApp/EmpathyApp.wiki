@@ -3,3 +3,4 @@
 * [[External sw dependencies]]
   * [[Risks and defects]]
 * [[Tools and resources]]
+* [[Remote site booking and overview]]
