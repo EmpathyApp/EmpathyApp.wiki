@@ -1,4 +1,4 @@
-1. Security review, see issue #18
+1. [[Security review]]
 2. do code review for both client and server side
 3. Verify that there are no issues left for release or testing
 4. Verify that all tests have been run and have passed [link](https://github.com/EmpathyApp/EmpathyApp/wiki/Test-protocol)
