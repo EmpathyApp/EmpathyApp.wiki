@@ -22,16 +22,14 @@ Documentation | [link](http://en.wikipedia.org/wiki/Software_documentation) | [l
 
 All issue labels that don't have a prefix sign are mapped to the table above, the others are:
 **[_priority](https://github.com/EmpathyApp/EmpathyApp/labels/_priority)**, 
-[_code quality](https://github.com/EmpathyApp/EmpathyApp/labels/_code%20quality), 
-[_security](https://github.com/EmpathyApp/EmpathyApp/labels/_security), 
-[_question](https://github.com/EmpathyApp/EmpathyApp/labels/_question)
+[_security](https://github.com/EmpathyApp/EmpathyApp/labels/_security)
 
 
 #### What are the team members up to?
 
 Person | Personal todo | Assigned issues | Profile | Timezone | Cares for
 --- | --- | --- | --- | --- | --- | ---
-SunyataZero (Tord) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/23) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/SunyataZero) | [link](https://github.com/SunyataZero) | GMT+1 | Volunteer coordination, Documentation, test strategy, programming
+SunyataZero (Tord) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/23) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/SunyataZero) | [link](https://github.com/SunyataZero) | GMT+1 | Volunteer coordination, documentation, tech design, test strategy
 sebaste | - | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/sebaste) | [link](https://github.com/sebaste) | GMT+1 | Code review php+js
 Peijman | - | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/Peijman) | [link](https://github.com/Peijman) | GMT-8 | CEO, ux design
 Prashanth | - | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/Peijman) | [link](https://github.com/prashanthr) | GMT-6 | Volunteer, Programming php+js, Code Reviews
