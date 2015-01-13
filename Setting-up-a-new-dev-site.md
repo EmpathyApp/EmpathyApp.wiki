@@ -1,4 +1,15 @@
 
+### Creating a new subdomain
+
+Prerequisites: Access to cPanel (at arvixe) needed
+
+1. Login in with cPanel
+
+2. Under the heading "domains" you can find "subdomains"
+
+3. Create a new subdomain, please choose the name of a person known for his/her empathy (examples: mandela, kuanyin)
+
+
 ### Wordpress installation
 
 Prerequisites: Access to cPanel (at arvixe) needed
@@ -10,6 +21,7 @@ Prerequisites: Access to cPanel (at arvixe) needed
 3. find wordpress and click "install"
 
 4. wordpress install settings:
+  * use the subdomain created earlier
   * use a descriptive name for the db (preferrable the same name as the subdomain, but only 7 characters are allowed)
   * "in directory": remove "wp" from the path so this field is empty (this is important!)
   * for all email fields: use your own email
