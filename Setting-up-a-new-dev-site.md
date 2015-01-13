@@ -54,11 +54,11 @@ Install neat skype status pro/v2 *from file* (ask SunyataZero if you don't have 
   * Visible name: set to "empathizer!" ("Call " will be prepended to the name)
   * activate "initial check"
 
-2. settings -> permalink settings
-  * Choose "Post name"
-
-3. settings -> discussion
+2. settings -> discussion
   * Uncheck "Allow people to post comments on new articles"
+
+3. settings -> permalink settings
+  * Choose "Post name"
 
 
 #### Adding the pages
@@ -67,7 +67,7 @@ Pages -> Add new
 
 Title | Permalink | Shortcode (enter into page body after switching to "text" mode)
 --- | --- | ---
-Home | Clear this field | [skype skypenames="echo123, tord_dellsen, infinitytaal, empathizer_tord"]
+Home | Clear this field if possible | [skype skypenames="echo123, tord_dellsen, infinitytaal, empathizer_tord"]
 Email form | Doesn't need to be changed | [ea_email_form]
 Email sent | Doesn't need to be changed | [ea_email_sent]
 Donation form | Doesn't need to be changed | [ea_donation_form]
