@@ -1,5 +1,5 @@
 * [Home](https://github.com/EmpathyApp/EmpathyApp/wiki)
 * [[Test protocol]]
-* [[External software]]
+* [[External sw dependencies]]
   * [[Risks and defects]]
 * [[Tools and resources]]
