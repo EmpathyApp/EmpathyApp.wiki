@@ -88,4 +88,8 @@ Donation sent | Doesn't need to be changed | [ea_donation_sent]
 ### Remote access
 
 * admin login (that you set when installing)
+  * if you didn't install yourself, ask the person who installed wp to create an account
+
+  (This can be done by going to Users -> Add new, and then choosing role: admin, and activate the checkbox "email password to new user")
+
 * ftp connection (Please ask SunyataZero about this)
