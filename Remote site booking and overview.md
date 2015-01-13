@@ -2,7 +2,7 @@ Name | Booked by | Function | Notes
 --- | --- | --- | --- | ---
 mandela.ihavearrived.org | Peijman | For theme experimentation |
 kuanyin.ihavearrived.org | No-one | Demo site |
-garshin.ihavearrived.org | Prashanth | Developer site | ftp account also set up
+garshin.ihavearrived.org | Prashanth | Developer site | ftp account and admin user added
 gorky.ihavearrived.org | Christine | Developer site | ftp account also set up
 coetzee.ihavearrived.org | Tord | Developer site |
 empathyapp.org | No-one | Production site, "real" site |
