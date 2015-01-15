@@ -23,7 +23,7 @@ Prerequisites: Access to cPanel (at arvixe) needed
 4. wordpress install settings:
   * use the subdomain created earlier
   * use a descriptive name for the db (preferrable the same name as the subdomain, but only 7 characters are allowed)
-  * "in directory": remove "wp" from the path so this field is empty (this is important!)
+  * "in directory": remove "wp" from the path so this field is empty *(this is important!)*
   * for all email fields: use your own email
 
   After the install is done don't forget to save login name and password plus all info that came in the email
@@ -65,9 +65,11 @@ Install neat skype status pro/v2 *from file* (ask SunyataZero if you don't have 
 
 Pages -> Add new
 
+Please note: You will not see changes until the Empathy App plugin has been uploaded
+
 Title | Permalink | Shortcode (enter into page body after switching to "text" mode)
 --- | --- | ---
-Home | Clear this field if possible | [skype skypenames="echo123, tord_dellsen, infinitytaal, empathizer_tord"]
+Home | Clear this field if possible | [skype skypenames="echo123, infinitytaal"]
 Email form | Doesn't need to be changed | [ea_email_form]
 Email sent | Doesn't need to be changed | [ea_email_sent]
 Donation form | Doesn't need to be changed | [ea_donation_form]
@@ -90,6 +92,7 @@ Donation sent | Doesn't need to be changed | [ea_donation_sent]
 Prerequisites: ftp account
 
 1. Upload all files (if you are using Netbeans (or probably many other IDEs) this can be done from there
+  * Directory: /public_html/{name_of_subdomain}/wp-content/plugins/empathyapp
 
 2. Go to the wp admin area, then choose Plugins, and activate
 
@@ -104,3 +107,12 @@ Prerequisites: ftp account
 This can be done by going to Users -> Add new, and then choosing role: admin, and activate the checkbox "email password to new user"
 
 If you didn't install yourself, ask the person who installed wp to create an admin account
+
+
+#### Appendix B: Uninstalling the plugin
+
+TODO
+
+Simple version: Disable the plugin and remove all the files
+
+Removing the files will not remove db tables
