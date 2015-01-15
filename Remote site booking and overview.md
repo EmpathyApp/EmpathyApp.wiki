@@ -7,4 +7,4 @@ gorky.ihavearrived.org | Christine | Developer site | ftp account setup and admi
 coetzee.ihavearrived.org | Tord | Developer site |
 www.empathyapp.org | No-one | Production site, "real" site |
 
-See also [[Setting up a new dev site]]
+See also [[Setting up a new site]]
