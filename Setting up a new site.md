@@ -100,6 +100,8 @@ Prerequisites: ftp account
   1. Upload the plugin source again (some directories may not have been created)
   2. Refresh the plugin page and try activating the plugin again
 
+(An alternative to ftp-ing up the files is to (1) zip the files you want to upload and (2) use the file manager in cPanel to upload the files, then (3) extract the files from inside the file manager)
+
 ***
 
 #### Appendix A: Creating new users
