@@ -22,6 +22,5 @@ To be added as a contributor, please contact SunyataZero (Tord) who is volunteer
 
 #### What can i do right now?
 
-* Help out with one of the [code review issues](https://github.com/EmpathyApp/EmpathyApp/issues?q=is%3Aopen+is%3Aissue+no%3Aassignee+label%3A%22_code+quality%22)
-  * Or do code review of other parts of the code (it may be easier to learn when being active in the reading, and of course you might find important things that could be improved)
+* Or do code review of other parts of the code (it may be easier to learn when being active in the reading, and of course you might find important things that could be improved)
 * Take one of the other [unassigned issues](https://github.com/EmpathyApp/EmpathyApp/issues?q=is%3Aopen+is%3Aissue+no%3Aassignee)
