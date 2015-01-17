@@ -42,6 +42,7 @@ Prashanth | [link](https://github.com/EmpathyApp/EmpathyApp/issues/44) | [link](
 
 ##### How can I choose an issue to work on?
 * Here is a list of [filtered issues](https://github.com/EmpathyApp/EmpathyApp/issues?q=is%3Aopen+is%3Aissue+-label%3A_security+-label%3A%22tech+design%22+-label%3A%22ux+design%22+no%3Aassignee) to make it easier to find a good issue to work on
-
+* If you like to work on an issue related to tech design or security or you like to do write some documentation, please contact Tord (SunyataZero) first
+* If you want to choose an issue related to ux design, please contact Peijman
 
 Remember: Don’t do anything that isn’t play❣
