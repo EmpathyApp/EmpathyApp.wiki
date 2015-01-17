@@ -12,8 +12,10 @@ To be added as a contributor, please contact SunyataZero (Tord) who is volunteer
 #### What can I do to make helping out easier?
 
 * Create a checklist todo task *for personal todos*
-  * close it
+  * assign it to yourself 
+  * close it (if you like to avoid seeing it in the standard issue list)
   * create a link to it so you can refer to it later on
+  * if you like: create a link in the 2nd column at the wiki home page under the heading "What are the team members up to?"
   * use github extended markdown syntax to show checkboxes (doesn't work the same way here on the wiki, this is the reason for creating and closing instead of using the wiki for this)
   * [Example](https://github.com/EmpathyApp/EmpathyApp/issues/23)
 * Use templates / checklists when working (found in one of the columns on the wiki's [[Home]] page)
