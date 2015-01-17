@@ -11,6 +11,8 @@ The names are chosen from people who embody empathy or compassion, if you have a
 * Tutu
 * Roy
 * tenzin gyatso (sp?)
+* kristin neff
+* christina feldman
 * 
 
 See also [[Setting up a new site]]
