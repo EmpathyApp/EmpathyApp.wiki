@@ -57,7 +57,10 @@ Install neat skype status pro/v2 *from file* (ask SunyataZero if you don't have 
 2. settings -> discussion
   * Uncheck "Allow people to post comments on new articles"
 
-3. settings -> permalink settings
+3. settings -> general
+  * Check "Anyone can register"
+
+4. settings -> permalink settings
   * Choose "Post name"
 
 
