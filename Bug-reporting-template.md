@@ -7,6 +7,8 @@
 
 ##### Site
 
+##### Empathy app version
+
 ##### Log output
 cpanel error log, php/js debug output, apache log, etc
 ```
