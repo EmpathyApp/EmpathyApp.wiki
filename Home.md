@@ -34,9 +34,14 @@ sebaste | - | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/se
 Peijman | - | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/Peijman) | [link](https://github.com/Peijman) | GMT-8 | CEO, ux design
 Prashanth | [link](https://github.com/EmpathyApp/EmpathyApp/issues/44) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/Peijman) | [link](https://github.com/prashanthr) | GMT-6 | Volunteer, Programming php+js, Code Reviews
 
+
 #### Want to help out?
 * Some help [[Getting started]]
 * A tech-oriented intro can be found in the [readme file](https://github.com/EmpathyApp/EmpathyApp/blob/master/README.md)
 * If you know of anyone else who could be interested please send them this ad: [[Empathy-App-looking-for-web-development-volunteers!]]
+
+##### How can I choose an issue to work on?
+* Here is a list of [filtered issues](https://github.com/EmpathyApp/EmpathyApp/issues?q=is%3Aopen+is%3Aissue+-label%3A_security+-label%3A%22tech+design%22+-label%3A%22ux+design%22+no%3Aassignee) to make it easier to find a good issue to work on
+
 
 Remember: Don’t do anything that isn’t play❣
