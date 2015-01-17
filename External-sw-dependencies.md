@@ -1,4 +1,4 @@
-Software | Ver | Documentation | Support | License | Compat [*link*](http://caniuse.com/)
+Software | Ver | Docs | Support | License | Compat [*link*](http://caniuse.com/)
 --- | --- | --- | --- | --- | ---
 Hosting: arvixe | 
 php |
