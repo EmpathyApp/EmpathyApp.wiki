@@ -16,7 +16,7 @@ Here are a couple of supporting activites:
 
 Activity | wikipedia | Open issues | Templates/Checklists
 --- | --- | --- | ---
-Bug fixing | [debugging](http://en.wikipedia.org/wiki/Debugging) | [link](https://github.com/EmpathyApp/EmpathyApp/labels/bug) | [problem solving](https://github.com/EmpathyApp/EmpathyApp/wiki/Problem-solving-template/_edit)
+Bug fixing | [*debugging*](http://en.wikipedia.org/wiki/Debugging) | [link](https://github.com/EmpathyApp/EmpathyApp/labels/bug) | [problem solving](https://github.com/EmpathyApp/EmpathyApp/wiki/Problem-solving-template/_edit)
 Documentation | [*link*](http://en.wikipedia.org/wiki/Software_documentation) | [link](https://github.com/EmpathyApp/EmpathyApp/labels/documentation) |
 
 
