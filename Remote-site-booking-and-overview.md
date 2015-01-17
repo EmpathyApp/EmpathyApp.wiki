@@ -7,12 +7,4 @@ gorky.ihavearrived.org | Christine | Developer site | ftp account setup and admi
 coetzee.ihavearrived.org | Tord | Developer site |
 www.empathyapp.org | No-one | Production site, "real" site |
 
-The names are chosen from people who embody empathy or compassion, if you have any ideas, please enter them into the list below and they can then be used in the future if we need more subdomains
-* Tutu
-* Roy
-* tenzin gyatso (sp?)
-* kristin neff
-* christina feldman
-* 
-
 See also [[Setting up a new site]]
