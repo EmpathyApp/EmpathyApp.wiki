@@ -99,7 +99,7 @@ An alternative way to install (requires an ftp account):
 1. Upload all files (if you are using Netbeans (or probably many other IDEs) this can be done from there
   * Directory: /public_html/{name_of_subdomain}/wp-content/plugins/empathy_app
     * The path is important because when installing in the way above and when an automatic installation is done the "empathy_app" directory is chosen automatically
-    * **Please note: The directory name has been changed from "empathyapp" to "empathy_app", please update your developer path if you are using the old path**
+    * **Important: The directory name has been changed from "empathyapp" to "empathy_app", please update your developer path if you are using the old path**
 2. Go to the wp admin area, then choose Plugins, and activate
   If there are problems with any of these two steps (often is unforturnately):
   1. Upload the plugin source again (some directories may not have been created)
