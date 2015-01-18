@@ -92,18 +92,16 @@ Donation sent | Doesn't need to be changed | [ea_donation_sent]
 
 ### Uploading the EmpathyApp plugin
 
-Prerequisites: ftp account
+Please see [[Installing or upgrading the Empathy App plugin]]
+
+An alternative way to install (requires an ftp account):
 
 1. Upload all files (if you are using Netbeans (or probably many other IDEs) this can be done from there
   * Directory: /public_html/{name_of_subdomain}/wp-content/plugins/empathyapp
-
 2. Go to the wp admin area, then choose Plugins, and activate
-
   If there are problems with any of these two steps (often is unforturnately):
   1. Upload the plugin source again (some directories may not have been created)
   2. Refresh the plugin page and try activating the plugin again
-
-(An alternative to ftp-ing up the files is to (1) zip the files you want to upload and (2) use the file manager in cPanel to upload the files, then (3) extract the files from inside the file manager)
 
 ***
 
