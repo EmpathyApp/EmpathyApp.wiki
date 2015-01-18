@@ -1,6 +1,6 @@
 
 1. Download [the latest version](https://github.com/EmpathyApp/EmpathyApp/archive/master.zip) directly
-  * (Alternatively: You can find the same file by going to the [code section](https://github.com/EmpathyApp/EmpathyApp) on github and looking/searching for the button "Download ZIP")
+  * (Alternatively: You can find the same file by going to the [code section](https://github.com/EmpathyApp/EmpathyApp) on github and clicking the button "Download ZIP")
 2. Log in as admin on your wp site
 3. *If upgrading:* Go to Plugins -> All plugins
   1. Deactivate the Empathy App plugin
