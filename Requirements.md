@@ -5,7 +5,7 @@ When editing this document, please do not remove the comments for each section w
 
 # Software Requirements Specification for Empathy App
 
-Version 0.1 *not approved*
+Version 0.1 ***not approved***
 
 This document is based on a template with this copyright: "Copyright © 1999 by Karl E. Wiegers. Permission is granted to use, modify, and distribute this document."
 
@@ -49,7 +49,12 @@ Goals:
 
 ![product overview](https://cloud.githubusercontent.com/assets/10245688/5824611/fcb0d13c-a0e5-11e4-98d9-73242f0f6917.png)
 
-The latest version of this document can be found [here](https://docs.google.com/drawings/d/1hgZ-0tdPJqmyoK4unhMS8gfTUU0RVf4LiA3CCMuaJuQ/edit?usp=sharing)
+The latest version of this document can be found *[here](https://docs.google.com/drawings/d/1hgZ-0tdPJqmyoK4unhMS8gfTUU0RVf4LiA3CCMuaJuQ/edit?usp=sharing)*
+
+![before call](https://cloud.githubusercontent.com/assets/10245688/5824856/4dc8e568-a0e7-11e4-82f5-64ba1469ab0d.png)
+![after call donation](https://cloud.githubusercontent.com/assets/10245688/5824857/4de752a0-a0e7-11e4-85b2-4720b241e98c.png)
+
+The latest versions of these files can be found *[here](https://docs.google.com/drawings/d/12hOU9pnb-KRPLXShBbNHLvM_t3rNvWtYTpedPNwzLm8/edit?usp=sharing)* and *[here](https://docs.google.com/drawings/d/11gqkzMLTLrfhNChdpXUX40kKZHw8PI5NVm6USfZCCME/edit?usp=sharing)*
 
 
 #### 2. Product Functions
@@ -59,54 +64,63 @@ The latest version of this document can be found [here](https://docs.google.com/
 * Storing information enabling calculation of how much money is going to each empathizer
 * Storing information enabling understanding of user behavior
 
-Possibly: Connecting callers with empathizers through the phone system
+Possibly: Connecting callers with empathizers through the standard phone system
 
 Also see this document written by Peijman: [Versions google doc](https://docs.google.com/document/d/1_8-Cua7gF3qJ-RRYXt-lavWDeioxmVYAeJpJA6Q_l1k/edit?usp=sharing)
 
 #### 3. User Classes and Characteristics
 <Identify the various user classes that you anticipate will use this product. User classes may be differentiated based on frequency of use, subset of product functions used, technical expertise, security or privilege levels, educational level, or experience. Describe the pertinent characteristics of each user class. Certain requirements may pertain only to certain user classes. Distinguish the most important user classes for this product from those who are less important to satisfy.>
-1. Caller
-TODO
+User | Functions used
+--- | ---
+Caller | Easy access to software, good "onboarding" experience
+Empathizer | Onboarding not as important as day-to-day experience
+Administrator | Able to collect call data, can change theme settings, can change suggested donation multiplier (based on nr of minutes)
 
-2. Empathizer
-TODO
-
-3. Administrator
-TODO
 
 #### 4. Operating Environment
 <Describe the environment in which the software will operate, including the hardware platform, operating system and versions, and any other software components or applications with which it must peacefully coexist.>
+
 We want the software to work with a wide variety of platforms, but especially important is mobile phones
+
 
 #### 5. Design and Implementation Constraints
 <Describe any items or issues that will limit the options available to the developers. These might include: corporate or regulatory policies; hardware limitations (timing requirements, memory requirements); interfaces to other applications; specific technologies, tools, and databases to be used; parallel operations; language requirements; communications protocols; security considerations; design conventions or programming standards (for example, if the customer’s organization will be responsible for maintaining the delivered software).>
-TODO Not determined at the time of writing
+
+TODO (Not determined at the time of writing)
+
 
 #### 6. User Documentation
 <List the user documentation components (such as user manuals, on-line help, and tutorials) that will be delivered along with the software. Identify any known user documentation delivery formats or standards.>
-* Callers: System is expected to be user-friendly enough to not need a manual
+
+* Callers: Interface is expected to be intuitive enough to not need a manual
 * Empathizers: A guide for empathizers will be used, (an early version can be found here: [[Empathizer documentation]])
-* Administrators: Low prio because of size of group and ease of access to knowledge in other ways
+* Administrators: Low prio because of the small size of this group and the ease of access to knowledge in other ways (communication with developers)
+
 
 #### 7. Assumptions and Dependencies
 <List any assumed factors (as opposed to known facts) that could affect the requirements stated in the SRS. These could include third-party or commercial components that you plan to use, issues around the development or operating environment, or constraints. The project could be affected if these assumptions are incorrect, are not shared, or change. Also identify any dependencies the project has on external factors, such as software components that you intend to reuse from another project, unless they are already documented elsewhere (for example, in the vision and scope document or the project plan).>
+
 TODO
 
 Dependencies:
 * Communication software
 * Javascript
-* A server-side programming language (and framework)
+* A server-side programming language and framework
 * Stripe
+
 
 
 ## 3. External Interface Requirements
 
+
 #### 1. User Interfaces
 <Describe the logical characteristics of each interface between the software product and the users. This may include sample screen images, any GUI standards or product family style guides that are to be followed, screen layout constraints, standard buttons and functions (e.g., help) that will appear on every screen, keyboard shortcuts, error message display standards, and so on. Define the software components for which a user interface is needed. Details of the user interface design should be documented in a separate user interface specification.>
+
 TODO
 
 Screen layout constraints:
 * 320 px min width (mobile phones)
+
 
 #### 2. Hardware Interfaces
 <Describe the logical and physical characteristics of each interface between the software product and the hardware components of the system. This may include the supported device types, the nature of the data and control interactions between the software and the hardware, and communication protocols to be used.>
@@ -119,13 +133,22 @@ Supported device types:
   * Windows
   * MacOS
 
+
 #### 3. Software Interfaces
 <Describe the connections between this product and other specific software components (name and version), including databases, operating systems, tools, libraries, and integrated commercial components. Identify the data items or messages coming into the system and going out and describe the purpose of each. Describe the services needed and the nature of communications. Refer to documents that describe detailed application programming interface protocols. Identify data that will be shared across software components. If the data sharing mechanism must be implemented in a specific way (for example, use of a global data area in a multitasking operating system), specify this as an implementation constraint.>
-TODO
+
+Here is a list for our current prototype: [[External sw dependencies]]
+
+Web browsers:
+* TODO
+
 
 #### 4. Communications Interfaces
 <Describe the requirements associated with any communications functions required by this product, including e-mail, web browser, network server communications protocols, electronic forms, and so on. Define any pertinent message formatting. Identify any communication standards that will be used, such as FTP or HTTP. Specify any communication security or encryption issues, data transfer rates, and synchronization mechanisms.>
+
 * SSL (HTTPS)
+
+
 
 ## 4. System Features
 <This template illustrates organizing the functional requirements for the product by system features, the major services provided by the product. You may prefer to organize this section by use case, mode of operation, user class, object class, functional hierarchy, or combinations of these, whatever makes the most logical sense for your product.>
@@ -198,8 +221,6 @@ See [[Abbreviations and explanations]]
 
 ### Appendix B: Analysis Models
 <Optionally, include any pertinent analysis models, such as data flow diagrams, class diagrams, state-transition diagrams, or entity-relationship diagrams.>
-* *[Before call interaction google doc](https://docs.google.com/drawings/d/12hOU9pnb-KRPLXShBbNHLvM_t3rNvWtYTpedPNwzLm8/edit?usp=sharing)*
-* *[After call interaction google doc](https://docs.google.com/drawings/d/11gqkzMLTLrfhNChdpXUX40kKZHw8PI5NVm6USfZCCME/edit?usp=sharing)*
 
 ### Appendix C: To Be Determined List
 <Collect a numbered list of the TBD (to be determined) references that remain in the SRS so they can be tracked to closure.>
