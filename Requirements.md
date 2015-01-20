@@ -1,4 +1,4 @@
-*For a more general "high-level" understanding of where the information below fits into the software development process and requirements analysis, please see this article:* ***http://en.wikipedia.org/wiki/Requirements_analysis***
+*For a more general ("high-level") understanding of where the information below fits into the software development process and requirements analysis, please see this article:* ***http://en.wikipedia.org/wiki/Requirements_analysis***
 
 When editing this document, please do not remove the comments for each section which can be seen when editing (inside the lesser than and greater than signs) since these comments gives suggestions of how to write each section
 
@@ -34,8 +34,6 @@ TODO
 
 #### 5. References
 <List any other documents or Web addresses to which this SRS refers. These may include user interface style guides, contracts, standards, system requirements specifications, use case documents, or a vision and scope document. Provide enough information so that the reader could access a copy of each reference, including title, author, version number, date, and source or location.>
-* *[Before call interaction google doc](https://docs.google.com/drawings/d/12hOU9pnb-KRPLXShBbNHLvM_t3rNvWtYTpedPNwzLm8/edit?usp=sharing)*
-* *[After call interaction google doc](https://docs.google.com/drawings/d/11gqkzMLTLrfhNChdpXUX40kKZHw8PI5NVm6USfZCCME/edit?usp=sharing)*
 
 
 ## 2. Overall Description
@@ -86,23 +84,38 @@ TODO
 
 Dependencies:
 * Communication software
-* Web framework and programming language <---------
+* Javascript
+* A server-side programming language (and framework)
+* Stripe
 
 
 ## 3. External Interface Requirements
 
 #### 1. User Interfaces
 <Describe the logical characteristics of each interface between the software product and the users. This may include sample screen images, any GUI standards or product family style guides that are to be followed, screen layout constraints, standard buttons and functions (e.g., help) that will appear on every screen, keyboard shortcuts, error message display standards, and so on. Define the software components for which a user interface is needed. Details of the user interface design should be documented in a separate user interface specification.>
+TODO
+
+Screen layout constraints:
+* 320 px min width (mobile phones)
 
 #### 2. Hardware Interfaces
 <Describe the logical and physical characteristics of each interface between the software product and the hardware components of the system. This may include the supported device types, the nature of the data and control interactions between the software and the hardware, and communication protocols to be used.>
 
+Supported device types:
+* Mobile phones
+  * Android
+  * Iphone
+* Desktop computers
+  * Windows
+  * MacOS
+
 #### 3. Software Interfaces
 <Describe the connections between this product and other specific software components (name and version), including databases, operating systems, tools, libraries, and integrated commercial components. Identify the data items or messages coming into the system and going out and describe the purpose of each. Describe the services needed and the nature of communications. Refer to documents that describe detailed application programming interface protocols. Identify data that will be shared across software components. If the data sharing mechanism must be implemented in a specific way (for example, use of a global data area in a multitasking operating system), specify this as an implementation constraint.>
+TODO
 
 #### 4. Communications Interfaces
 <Describe the requirements associated with any communications functions required by this product, including e-mail, web browser, network server communications protocols, electronic forms, and so on. Define any pertinent message formatting. Identify any communication standards that will be used, such as FTP or HTTP. Specify any communication security or encryption issues, data transfer rates, and synchronization mechanisms.>
-
+* SSL (HTTPS)
 
 ## 4. System Features
 <This template illustrates organizing the functional requirements for the product by system features, the major services provided by the product. You may prefer to organize this section by use case, mode of operation, user class, object class, functional hierarchy, or combinations of these, whatever makes the most logical sense for your product.>
@@ -131,27 +144,52 @@ REQ-2:
 
 #### 5.1 Performance Requirements
 <If there are performance requirements for the product under various circumstances, state them here and explain their rationale, to help the developers understand the intent and make suitable design choices. Specify the timing relationships for real time systems. Make such requirements as specific as possible. You may need to state performance requirements for individual functional requirements or features.>
+* Max 1000 empathizers connected at the same time
+* Max 1000 callers connected at the same time
+
+Version 2: These numbers will increase
 
 #### 5.2 Safety Requirements
 <Specify those requirements that are concerned with possible loss, damage, or harm that could result from the use of the product. Define any safeguards or actions that must be taken, as well as actions that must be prevented. Refer to any external policies or regulations that state safety issues that affect the product’s design or use. Define any safety certifications that must be satisfied.>
+TODO
 
 #### 5.3 Security Requirements
 <Specify any requirements regarding security or privacy issues surrounding use of the product or protection of the data used or created by the product. Define any user identity authentication requirements. Refer to any external policies or regulations containing security issues that affect the product. Define any security or privacy certifications that must be satisfied.>
+Requirement | Action or safeguard
+--- | ---
+* Caller email stored securely
+* Empathizer call information stored securely
+* User agreement to terms and conditions
+
+Policies/regulations:
+* PCI compliance (for credit card information)
 
 #### 5.4 Software Quality Attributes
 <Specify any additional quality characteristics for the product that will be important to either the customers or the developers. Some to consider are: adaptability, availability, correctness, flexibility, interoperability, maintainability, portability, reliability, reusability, robustness, testability, and usability. Write these to be specific, quantitative, and verifiable when possible. At the least, clarify the relative preferences for various attributes, such as ease of use over ease of learning.>
+TODO
 
 #### 5.5 Business Rules
 <List any operating principles about the product, such as which individuals or roles can perform which functions under specific circumstances. These are not functional requirements in themselves, but they may imply certain functional requirements to enforce the rules.>
+TODO
+
+* Peijman: CEO
+* Mica: CCO
+* Tord: Volunteer coordinator
 
 #### 6. Other Requirements
 <Define any other requirements not covered elsewhere in the SRS. This might include database requirements, internationalization requirements, legal requirements, reuse objectives for the project, and so on. Add any new sections that are pertinent to the project.>
+TODO
+
+Q: Will user information be transferrable from version 1 to version 2?
 
 ### Appendix A: Glossary
 <Define all the terms necessary to properly interpret the SRS, including acronyms and abbreviations. You may wish to build a separate glossary that spans multiple projects or the entire organization, and just include terms specific to a single project in each SRS.>
+See [[Abbreviations and explanations]]
 
 ### Appendix B: Analysis Models
 <Optionally, include any pertinent analysis models, such as data flow diagrams, class diagrams, state-transition diagrams, or entity-relationship diagrams.>
+* *[Before call interaction google doc](https://docs.google.com/drawings/d/12hOU9pnb-KRPLXShBbNHLvM_t3rNvWtYTpedPNwzLm8/edit?usp=sharing)*
+* *[After call interaction google doc](https://docs.google.com/drawings/d/11gqkzMLTLrfhNChdpXUX40kKZHw8PI5NVm6USfZCCME/edit?usp=sharing)*
 
 ### Appendix C: To Be Determined List
 <Collect a numbered list of the TBD (to be determined) references that remain in the SRS so they can be tracked to closure.>
