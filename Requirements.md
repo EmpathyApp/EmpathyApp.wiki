@@ -7,6 +7,8 @@ When editing this document, please do not remove the comments for each section w
 
 Version 0.1 *not approved*
 
+This document is based on a template with this copyright: "Copyright © 1999 by Karl E. Wiegers. Permission is granted to use, modify, and distribute this document."
+
 ### Revision History
 
 Name | Date | Reason For Changes | Version
@@ -18,11 +20,11 @@ Tord | 2014-01-20 | First version | 0.1
 
 #### 1. Purpose 
 <Identify the product whose software requirements are specified in this document, including the revision or release number. Describe the scope of the product that is covered by this SRS, particularly if this SRS describes only part of the system or a single subsystem.>
-SRS for Empathy App version 1.0
+Software requirement specification (SRS) for Empathy App version 1.0
 
 #### 2. Document Conventions
 <Describe any standards or typographical conventions that were followed when writing this SRS, such as fonts or highlighting that have special significance. For example, state whether priorities  for higher-level requirements are assumed to be inherited by detailed requirements, or whether every requirement statement is to have its own priority.>
-If a future version is discussed this will be explicitly mentioned in this document
+If a future version is discussed this will be explicitly mentioned in this document. Otherwise version 1.0 is implicitly assumed
 
 #### 3. Intended Audience and Reading Suggestions
 <Describe the different types of reader that the document is intended for, such as developers, project managers, marketing staff, users, testers, and documentation writers. Describe what the rest of this SRS contains and how it is organized. Suggest a sequence for reading the document, beginning with the overview sections and proceeding through the sections that are most pertinent to each reader type.>
@@ -30,7 +32,11 @@ The technical requirements may use some tech/nerd speech, for help please see [[
 
 #### 4. Product Scope
 <Provide a short description of the software being specified and its purpose, including relevant benefits, objectives, and goals. Relate the software to corporate goals or business strategies. If a separate vision and scope document is available, refer to it rather than duplicating its contents here.>
-TODO
+Empathy app connects trained empathizers to people in need of empathy
+
+Goals:
+* Reaching many people over the world in need of empathy
+* Building an alternative gift-economy through donations
 
 #### 5. References
 <List any other documents or Web addresses to which this SRS refers. These may include user interface style guides, contracts, standards, system requirements specifications, use case documents, or a vision and scope document. Provide enough information so that the reader could access a copy of each reference, including title, author, version number, date, and source or location.>
@@ -40,7 +46,11 @@ TODO
 
 #### 1. Product Perspective
 <Describe the context and origin of the product being specified in this SRS. For example, state whether this product is a follow-on member of a product family, a replacement for certain existing systems, or a new, self-contained product. If the SRS defines a component of a larger system, relate the requirements of the larger system to the functionality of this software and identify interfaces between the two. A simple diagram that shows the major components of the overall system, subsystem interconnections, and external interfaces can be helpful.>
-TODO
+
+![product overview](https://cloud.githubusercontent.com/assets/10245688/5824611/fcb0d13c-a0e5-11e4-98d9-73242f0f6917.png)
+
+The latest version of this document can be found [here](https://docs.google.com/drawings/d/1hgZ-0tdPJqmyoK4unhMS8gfTUU0RVf4LiA3CCMuaJuQ/edit?usp=sharing)
+
 
 #### 2. Product Functions
 <Summarize the major functions the product must perform or must let the user perform. Details will be provided in Section 3, so only a high level summary (such as a bullet list) is needed here. Organize the functions to make them understandable to any reader of the SRS. A picture of the major groups of related requirements and how they relate, such as a top level data flow diagram or object class diagram, is often effective.>
