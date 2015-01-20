@@ -21,10 +21,15 @@ Based on the structure found [here](http://en.wikipedia.org/wiki/Software_requir
 ###### System Interfaces
 
 ###### User Interfaces
+* 
+*
 
 ###### Hardware interfaces
+* Desktop computer
+* Mobile phone
 
 ###### Software interfaces
+* Communication software like skype, linphone, or web-based like phono or twilio, webrtc
 
 ###### Communication Interfaces
 
