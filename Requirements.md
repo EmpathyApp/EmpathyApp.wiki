@@ -28,7 +28,8 @@ Software requirement specification (SRS) for Empathy App version 1.0
 #### 2. Document Conventions
 <Describe any standards or typographical conventions that were followed when writing this SRS, such as fonts or highlighting that have special significance. For example, state whether priorities  for higher-level requirements are assumed to be inherited by detailed requirements, or whether every requirement statement is to have its own priority.>
 
-If a future version is discussed this will be explicitly mentioned in this document. Otherwise version 1.0 is implicitly assumed
+* If a future version is discussed this will be explicitly mentioned in this document. Otherwise version 1.0 is implicitly assumed
+* ***Examples in this document are from the prototype we have at the time of writing, this doesn't mean that we need to use skype or other technologies shown in the examples***
 
 
 #### 3. Intended Audience and Reading Suggestions
@@ -140,7 +141,11 @@ Dependencies:
 
 ###### Caller interfaces
 
+**Front page:**
+
 ![front_page](https://cloud.githubusercontent.com/assets/10245688/5825839/9f87324a-a0ee-11e4-9202-0ffea35fffa9.png)
+
+**Registration:**
 
 ![registration](https://cloud.githubusercontent.com/assets/10245688/5825894/039a05be-a0ef-11e4-8585-897b92fdc5f4.png)
 
@@ -202,24 +207,101 @@ Web browsers:
 ## 4. System Features
 <This template illustrates organizing the functional requirements for the product by system features, the major services provided by the product. You may prefer to organize this section by use case, mode of operation, user class, object class, functional hierarchy, or combinations of these, whatever makes the most logical sense for your product.>
 
-#### 1. System Feature 1
-<Don’t really say “System Feature 1.” State the feature name in just a few words.>
+#### 1. Caller phone call to empathizer
+<State the feature name in just a few words.>
 
 ###### 1. Description and Priority
 <Provide a short description of the feature and indicate whether it is of High, Medium, or Low priority. You could also include specific priority component ratings, such as benefit, penalty, cost, and risk (each rated on a relative scale from a low of 1 to a high of 9).>
 
+Ability for the "caller" user to call an empathizer
+
 ###### 2. Stimulus/Response Sequences
 <List the sequences of user actions and system responses that stimulate the behavior defined for this feature. These will correspond to the dialog elements associated with use cases.>
+
+Stimulus: None
+
+Response: System finds an empathizer (if available) using a queue system as well as presence information, the call is then directed to this empathizer
 
 ###### 3. Functional Requirements
 <Itemize the detailed functional requirements associated with this feature. These are the software capabilities that must be present in order for the user to carry out the services provided by the feature, or to execute the use case. Include how the product should respond to anticipated error conditions or invalid inputs. Requirements should be concise, complete, unambiguous, verifiable, and necessary. Use “TBD” as a placeholder to indicate when necessary information is not yet available.>
 
 <Each requirement should be uniquely identified with a sequence number or a meaningful tag of some kind.>
 
-REQ-1:	
-REQ-2:	
+* **PRE-1:** Presence information showing the empathizer as online or offline
+* **PRE-2:** Presence information showing if the user is currently in a call
+* **COM-1:** Communication solution for initiating a call between two people
 
-#### 2. System Feature 2 (and so on)
+
+
+#### 2. Empathizer recieving call from caller
+<State the feature name in just a few words.>
+
+###### 1. Description and Priority
+<Provide a short description of the feature and indicate whether it is of High, Medium, or Low priority. You could also include specific priority component ratings, such as benefit, penalty, cost, and risk (each rated on a relative scale from a low of 1 to a high of 9).>
+
+Ability for the empathizer to recieve a call from a caller
+
+###### 2. Stimulus/Response Sequences
+<List the sequences of user actions and system responses that stimulate the behavior defined for this feature. These will correspond to the dialog elements associated with use cases.>
+
+Stimulus: Incoming call
+
+Response: Empathizer taking call
+
+###### 3. Functional Requirements
+<Itemize the detailed functional requirements associated with this feature. These are the software capabilities that must be present in order for the user to carry out the services provided by the feature, or to execute the use case. Include how the product should respond to anticipated error conditions or invalid inputs. Requirements should be concise, complete, unambiguous, verifiable, and necessary. Use “TBD” as a placeholder to indicate when necessary information is not yet available.>
+
+<Each requirement should be uniquely identified with a sequence number or a meaningful tag of some kind.>
+
+* **COM-2:** Communication solution for recieving a call between two people
+
+
+
+#### 3. Email with donation link sent to caller
+<State the feature name in just a few words.>
+
+###### 1. Description and Priority
+<Provide a short description of the feature and indicate whether it is of High, Medium, or Low priority. You could also include specific priority component ratings, such as benefit, penalty, cost, and risk (each rated on a relative scale from a low of 1 to a high of 9).>
+
+An email that contains a message and a link to a donation page is sent to the caller after the call is completed. The link also contains information for setting the recommended donation amount
+
+###### 2. Stimulus/Response Sequences
+<List the sequences of user actions and system responses that stimulate the behavior defined for this feature. These will correspond to the dialog elements associated with use cases.>
+
+Stimulus: End of call
+
+Response: An email is sent to the registered email address of the caller
+
+###### 3. Functional Requirements
+<Itemize the detailed functional requirements associated with this feature. These are the software capabilities that must be present in order for the user to carry out the services provided by the feature, or to execute the use case. Include how the product should respond to anticipated error conditions or invalid inputs. Requirements should be concise, complete, unambiguous, verifiable, and necessary. Use "TBD" as a placeholder to indicate when necessary information is not yet available.>
+
+<Each requirement should be uniquely identified with a sequence number or a meaningful tag of some kind.>
+
+* **WEB-2:** Web page "donation form"
+
+
+
+#### 4. Donation from caller
+<State the feature name in just a few words.>
+
+###### 1. Description and Priority
+<Provide a short description of the feature and indicate whether it is of High, Medium, or Low priority. You could also include specific priority component ratings, such as benefit, penalty, cost, and risk (each rated on a relative scale from a low of 1 to a high of 9).>
+
+The caller gets a chance to donate an amount that is recommended, and can change this amount as well if she wants. Recommended amount is based on the length of the call, as well as a variable which can be set by an administrator
+
+###### 2. Stimulus/Response Sequences
+<List the sequences of user actions and system responses that stimulate the behavior defined for this feature. These will correspond to the dialog elements associated with use cases.>
+
+Stimulus: Caller checking email inbox and clicking the donation link
+
+Response: After the donation has been made, the caller is redirected to a "thank you" page
+
+###### 3. Functional Requirements
+<Itemize the detailed functional requirements associated with this feature. These are the software capabilities that must be present in order for the user to carry out the services provided by the feature, or to execute the use case. Include how the product should respond to anticipated error conditions or invalid inputs. Requirements should be concise, complete, unambiguous, verifiable, and necessary. Use "TBD" as a placeholder to indicate when necessary information is not yet available.>
+
+<Each requirement should be uniquely identified with a sequence number or a meaningful tag of some kind.>
+
+* **WEB-2:** Web page "donation sent"
 
 
 ## 5. Other Nonfunctional Requirements
