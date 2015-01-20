@@ -1,4 +1,4 @@
-*For a more general ("high-level") understanding of where the information below fits into the software development process and requirements analysis, please see this article:* ***http://en.wikipedia.org/wiki/Requirements_analysis***
+*For a more general ("high-level") understanding of where the information below fits into requirements analysis and the software development process in general, please see this article:* ***http://en.wikipedia.org/wiki/Requirements_analysis***
 
 When editing this document, please do not remove the comments for each section which can be seen when editing (inside the lesser than and greater than signs) since these comments gives suggestions of how to write each section
 
@@ -309,8 +309,8 @@ Response: After the donation has been made, the caller is redirected to a "thank
 #### 5.1 Performance Requirements
 <If there are performance requirements for the product under various circumstances, state them here and explain their rationale, to help the developers understand the intent and make suitable design choices. Specify the timing relationships for real time systems. Make such requirements as specific as possible. You may need to state performance requirements for individual functional requirements or features.>
 
-* Max 1000 empathizers connected at the same time
 * Max 1000 callers connected at the same time
+* Max 2000 empathizers connected at the same time
 
 Version 2: These numbers will increase
 
