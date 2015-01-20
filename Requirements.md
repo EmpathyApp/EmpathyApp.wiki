@@ -18,28 +18,38 @@ Tord | 2014-01-20 | First version | 0.1
 
 ## 1. Introduction
 
+
 #### 1. Purpose 
 <Identify the product whose software requirements are specified in this document, including the revision or release number. Describe the scope of the product that is covered by this SRS, particularly if this SRS describes only part of the system or a single subsystem.>
+
 Software requirement specification (SRS) for Empathy App version 1.0
+
 
 #### 2. Document Conventions
 <Describe any standards or typographical conventions that were followed when writing this SRS, such as fonts or highlighting that have special significance. For example, state whether priorities  for higher-level requirements are assumed to be inherited by detailed requirements, or whether every requirement statement is to have its own priority.>
+
 If a future version is discussed this will be explicitly mentioned in this document. Otherwise version 1.0 is implicitly assumed
+
 
 #### 3. Intended Audience and Reading Suggestions
 <Describe the different types of reader that the document is intended for, such as developers, project managers, marketing staff, users, testers, and documentation writers. Describe what the rest of this SRS contains and how it is organized. Suggest a sequence for reading the document, beginning with the overview sections and proceeding through the sections that are most pertinent to each reader type.>
+
 The technical requirements may use some tech/nerd speech, for help please see [[Abbreviations and explanations]] in this wiki
+
 
 #### 4. Product Scope
 <Provide a short description of the software being specified and its purpose, including relevant benefits, objectives, and goals. Relate the software to corporate goals or business strategies. If a separate vision and scope document is available, refer to it rather than duplicating its contents here.>
+
 Empathy app connects trained empathizers to people in need of empathy
 
 Goals:
 * Reaching many people over the world in need of empathy
 * Building an alternative gift-economy through donations
 
+
 #### 5. References
 <List any other documents or Web addresses to which this SRS refers. These may include user interface style guides, contracts, standards, system requirements specifications, use case documents, or a vision and scope document. Provide enough information so that the reader could access a copy of each reference, including title, author, version number, date, and source or location.>
+
 
 
 ## 2. Overall Description
@@ -47,14 +57,11 @@ Goals:
 #### 1. Product Perspective
 <Describe the context and origin of the product being specified in this SRS. For example, state whether this product is a follow-on member of a product family, a replacement for certain existing systems, or a new, self-contained product. If the SRS defines a component of a larger system, relate the requirements of the larger system to the functionality of this software and identify interfaces between the two. A simple diagram that shows the major components of the overall system, subsystem interconnections, and external interfaces can be helpful.>
 
+###### System overview
+
 ![product overview](https://cloud.githubusercontent.com/assets/10245688/5824611/fcb0d13c-a0e5-11e4-98d9-73242f0f6917.png)
 
 The latest version of this document can be found *[here](https://docs.google.com/drawings/d/1hgZ-0tdPJqmyoK4unhMS8gfTUU0RVf4LiA3CCMuaJuQ/edit?usp=sharing)*
-
-![before call](https://cloud.githubusercontent.com/assets/10245688/5824856/4dc8e568-a0e7-11e4-82f5-64ba1469ab0d.png)
-![after call donation](https://cloud.githubusercontent.com/assets/10245688/5824857/4de752a0-a0e7-11e4-85b2-4720b241e98c.png)
-
-The latest versions of these files can be found *[here](https://docs.google.com/drawings/d/12hOU9pnb-KRPLXShBbNHLvM_t3rNvWtYTpedPNwzLm8/edit?usp=sharing)* and *[here](https://docs.google.com/drawings/d/11gqkzMLTLrfhNChdpXUX40kKZHw8PI5NVm6USfZCCME/edit?usp=sharing)*
 
 
 #### 2. Product Functions
@@ -67,6 +74,15 @@ The latest versions of these files can be found *[here](https://docs.google.com/
 Possibly: Connecting callers with empathizers through the standard phone system
 
 Also see this document written by Peijman: [Versions google doc](https://docs.google.com/document/d/1_8-Cua7gF3qJ-RRYXt-lavWDeioxmVYAeJpJA6Q_l1k/edit?usp=sharing)
+
+###### Interaction
+
+![before call](https://cloud.githubusercontent.com/assets/10245688/5824856/4dc8e568-a0e7-11e4-82f5-64ba1469ab0d.png)
+
+![after call donation](https://cloud.githubusercontent.com/assets/10245688/5824857/4de752a0-a0e7-11e4-85b2-4720b241e98c.png)
+
+The latest versions of these files can be found *[here](https://docs.google.com/drawings/d/12hOU9pnb-KRPLXShBbNHLvM_t3rNvWtYTpedPNwzLm8/edit?usp=sharing)* and *[here](https://docs.google.com/drawings/d/11gqkzMLTLrfhNChdpXUX40kKZHw8PI5NVm6USfZCCME/edit?usp=sharing)*
+
 
 #### 3. User Classes and Characteristics
 <Identify the various user classes that you anticipate will use this product. User classes may be differentiated based on frequency of use, subset of product functions used, technical expertise, security or privilege levels, educational level, or experience. Describe the pertinent characteristics of each user class. Certain requirements may pertain only to certain user classes. Distinguish the most important user classes for this product from those who are less important to satisfy.>
@@ -177,6 +193,7 @@ REQ-2:
 
 #### 5.1 Performance Requirements
 <If there are performance requirements for the product under various circumstances, state them here and explain their rationale, to help the developers understand the intent and make suitable design choices. Specify the timing relationships for real time systems. Make such requirements as specific as possible. You may need to state performance requirements for individual functional requirements or features.>
+
 * Max 1000 empathizers connected at the same time
 * Max 1000 callers connected at the same time
 
@@ -184,12 +201,12 @@ Version 2: These numbers will increase
 
 #### 5.2 Safety Requirements
 <Specify those requirements that are concerned with possible loss, damage, or harm that could result from the use of the product. Define any safeguards or actions that must be taken, as well as actions that must be prevented. Refer to any external policies or regulations that state safety issues that affect the product’s design or use. Define any safety certifications that must be satisfied.>
+
 TODO
 
 #### 5.3 Security Requirements
 <Specify any requirements regarding security or privacy issues surrounding use of the product or protection of the data used or created by the product. Define any user identity authentication requirements. Refer to any external policies or regulations containing security issues that affect the product. Define any security or privacy certifications that must be satisfied.>
-Requirement | Action or safeguard
---- | ---
+
 * Caller email stored securely
 * Empathizer call information stored securely
 * User agreement to terms and conditions
@@ -197,12 +214,16 @@ Requirement | Action or safeguard
 Policies/regulations:
 * PCI compliance (for credit card information)
 
+
 #### 5.4 Software Quality Attributes
 <Specify any additional quality characteristics for the product that will be important to either the customers or the developers. Some to consider are: adaptability, availability, correctness, flexibility, interoperability, maintainability, portability, reliability, reusability, robustness, testability, and usability. Write these to be specific, quantitative, and verifiable when possible. At the least, clarify the relative preferences for various attributes, such as ease of use over ease of learning.>
+
 TODO
+
 
 #### 5.5 Business Rules
 <List any operating principles about the product, such as which individuals or roles can perform which functions under specific circumstances. These are not functional requirements in themselves, but they may imply certain functional requirements to enforce the rules.>
+
 TODO
 
 * Peijman: CEO
@@ -211,16 +232,22 @@ TODO
 
 #### 6. Other Requirements
 <Define any other requirements not covered elsewhere in the SRS. This might include database requirements, internationalization requirements, legal requirements, reuse objectives for the project, and so on. Add any new sections that are pertinent to the project.>
+
 TODO
 
 Q: Will user information be transferrable from version 1 to version 2?
 
+
+
 ### Appendix A: Glossary
 <Define all the terms necessary to properly interpret the SRS, including acronyms and abbreviations. You may wish to build a separate glossary that spans multiple projects or the entire organization, and just include terms specific to a single project in each SRS.>
+
 See [[Abbreviations and explanations]]
+
 
 ### Appendix B: Analysis Models
 <Optionally, include any pertinent analysis models, such as data flow diagrams, class diagrams, state-transition diagrams, or entity-relationship diagrams.>
+
 
 ### Appendix C: To Be Determined List
 <Collect a numbered list of the TBD (to be determined) references that remain in the SRS so they can be tracked to closure.>
