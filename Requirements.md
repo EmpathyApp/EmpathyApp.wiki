@@ -138,10 +138,7 @@ Dependencies:
 #### 1. User Interfaces
 <Describe the logical characteristics of each interface between the software product and the users. This may include sample screen images, any GUI standards or product family style guides that are to be followed, screen layout constraints, standard buttons and functions (e.g., help) that will appear on every screen, keyboard shortcuts, error message display standards, and so on. Define the software components for which a user interface is needed. Details of the user interface design should be documented in a separate user interface specification.>
 
-TODO
-
-
-1. Caller interfaces
+###### Caller interfaces
 
 ![front_page](https://cloud.githubusercontent.com/assets/10245688/5825839/9f87324a-a0ee-11e4-9202-0ffea35fffa9.png)
 
@@ -155,16 +152,20 @@ TODO
 
 ![donation_form](https://cloud.githubusercontent.com/assets/10245688/5825607/f72eaaac-a0ec-11e4-88ab-0be95c708fef.png)
 
-2. Empathizer interfaces
+
+
+###### Empathizer interfaces
+
+Registration and login interfaces as above, and also this:
 
 ![email_form](https://cloud.githubusercontent.com/assets/10245688/5825606/f71744ac-a0ec-11e4-9f16-6aa19a2c4662.png)
 
 
-3. Admin interfaces
+###### Admin interfaces
 
+![call_records](https://cloud.githubusercontent.com/assets/10245688/5826202/2c8dfb9a-a0f1-11e4-876f-2663a39d1a11.png)
 
-Screen layout constraints:
-* 320 px min width (mobile phones)
+![settings](https://cloud.githubusercontent.com/assets/10245688/5826257/a9b8f3c2-a0f1-11e4-9d2f-921727e07ca1.png)
 
 
 #### 2. Hardware Interfaces
@@ -177,6 +178,9 @@ Supported device types:
 * Desktop computers
   * Windows
   * MacOS
+
+Screen layout constraints:
+* 320 px min width
 
 
 #### 3. Software Interfaces
