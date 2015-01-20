@@ -82,6 +82,11 @@ TODO Not determined at the time of writing
 
 #### 7. Assumptions and Dependencies
 <List any assumed factors (as opposed to known facts) that could affect the requirements stated in the SRS. These could include third-party or commercial components that you plan to use, issues around the development or operating environment, or constraints. The project could be affected if these assumptions are incorrect, are not shared, or change. Also identify any dependencies the project has on external factors, such as software components that you intend to reuse from another project, unless they are already documented elsewhere (for example, in the vision and scope document or the project plan).>
+TODO
+
+Dependencies:
+* Communication software
+* Web framework and programming language <---------
 
 
 ## 3. External Interface Requirements
