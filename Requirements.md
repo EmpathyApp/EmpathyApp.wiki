@@ -73,9 +73,12 @@ The latest version of this document can be found *[here](https://docs.google.com
 
 Possibly: Connecting callers with empathizers through the standard phone system
 
-Also see this document written by Peijman: [Versions google doc](https://docs.google.com/document/d/1_8-Cua7gF3qJ-RRYXt-lavWDeioxmVYAeJpJA6Q_l1k/edit?usp=sharing)
+Also see *[this](https://docs.google.com/document/d/1_8-Cua7gF3qJ-RRYXt-lavWDeioxmVYAeJpJA6Q_l1k/edit?usp=sharing)* document written by Peijman
+
 
 ###### Interaction
+
+***NOTE: The following two pictures assumes skype, which we have not decided to use yet but are presented here because they give a good idea of the interactions we are looking for***
 
 ![before call](https://cloud.githubusercontent.com/assets/10245688/5824856/4dc8e568-a0e7-11e4-82f5-64ba1469ab0d.png)
 
@@ -86,11 +89,12 @@ The latest versions of these files can be found *[here](https://docs.google.com/
 
 #### 3. User Classes and Characteristics
 <Identify the various user classes that you anticipate will use this product. User classes may be differentiated based on frequency of use, subset of product functions used, technical expertise, security or privilege levels, educational level, or experience. Describe the pertinent characteristics of each user class. Certain requirements may pertain only to certain user classes. Distinguish the most important user classes for this product from those who are less important to satisfy.>
-User | Functions used
+
+User | Considerations
 --- | ---
-Caller | Easy access to software, good "onboarding" experience
-Empathizer | Onboarding not as important as day-to-day experience
-Administrator | Able to collect call data, can change theme settings, can change suggested donation multiplier (based on nr of minutes)
+Caller | Ease of access to software, Minimal usage of the software itself ("counting mouseclicks"), Ease of making donations, Good "onboarding" experience
+Empathizer | Ease of use
+Administrator | Ability to collect call data, (Optional: Ability to change theme settings), Ability to change suggested donation multiplier (based on nr of minutes)
 
 
 #### 4. Operating Environment
@@ -109,7 +113,7 @@ TODO (Not determined at the time of writing)
 <List the user documentation components (such as user manuals, on-line help, and tutorials) that will be delivered along with the software. Identify any known user documentation delivery formats or standards.>
 
 * Callers: Interface is expected to be intuitive enough to not need a manual
-* Empathizers: A guide for empathizers will be used, (an early version can be found here: [[Empathizer documentation]])
+* Empathizers: A guide for empathizers will be used, (an early version can be found on this wiki: [[Empathizer documentation]])
 * Administrators: Low prio because of the small size of this group and the ease of access to knowledge in other ways (communication with developers)
 
 
@@ -120,9 +124,11 @@ TODO
 
 Dependencies:
 * Communication software
+  * Presence information solution
 * Javascript
 * A server-side programming language and framework
-* Stripe
+* Payment/donation system
+  * Ex: Stripe
 
 
 
@@ -133,6 +139,29 @@ Dependencies:
 <Describe the logical characteristics of each interface between the software product and the users. This may include sample screen images, any GUI standards or product family style guides that are to be followed, screen layout constraints, standard buttons and functions (e.g., help) that will appear on every screen, keyboard shortcuts, error message display standards, and so on. Define the software components for which a user interface is needed. Details of the user interface design should be documented in a separate user interface specification.>
 
 TODO
+
+
+1. Caller interfaces
+
+![front_page](https://cloud.githubusercontent.com/assets/10245688/5825839/9f87324a-a0ee-11e4-9202-0ffea35fffa9.png)
+
+![registration](https://cloud.githubusercontent.com/assets/10245688/5825894/039a05be-a0ef-11e4-8585-897b92fdc5f4.png)
+
+![login](https://cloud.githubusercontent.com/assets/10245688/5825893/0380ffc4-a0ef-11e4-8647-74f2cbb9533a.png)
+
+![communication_interface](https://cloud.githubusercontent.com/assets/10245688/5825943/6c11f282-a0ef-11e4-8694-54fc45146bae.png)
+
+![email_message](https://cloud.githubusercontent.com/assets/10245688/5825723/e016c6e6-a0ed-11e4-8e7c-dd4ddf8edce6.png)
+
+![donation_form](https://cloud.githubusercontent.com/assets/10245688/5825607/f72eaaac-a0ec-11e4-88ab-0be95c708fef.png)
+
+2. Empathizer interfaces
+
+![email_form](https://cloud.githubusercontent.com/assets/10245688/5825606/f71744ac-a0ec-11e4-9f16-6aa19a2c4662.png)
+
+
+3. Admin interfaces
+
 
 Screen layout constraints:
 * 320 px min width (mobile phones)
