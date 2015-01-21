@@ -207,6 +207,7 @@ Web browsers:
 ## 4. System Features
 <This template illustrates organizing the functional requirements for the product by system features, the major services provided by the product. You may prefer to organize this section by use case, mode of operation, user class, object class, functional hierarchy, or combinations of these, whatever makes the most logical sense for your product.>
 
+
 #### 1. Caller phone call to empathizer
 <State the feature name in just a few words.>
 
@@ -227,37 +228,13 @@ Response: System finds an empathizer (if available) using a queue system as well
 
 <Each requirement should be uniquely identified with a sequence number or a meaningful tag of some kind.>
 
-* **PRE-1:** Presence information showing the empathizer as online or offline
-* **PRE-2:** Presence information showing if the user is currently in a call
-* **COM-1:** Communication solution for initiating a call between two people
+* **PRE-1:** System gives presence information of the empathizer as online or offline
+* **PRE-2:** System gives presence information of the empathizer as currently in a call or not in a call
+* **COM-1:** System initiates a call between two people
 
 
 
-#### 2. Empathizer recieving call from caller
-<State the feature name in just a few words.>
-
-###### 1. Description and Priority
-<Provide a short description of the feature and indicate whether it is of High, Medium, or Low priority. You could also include specific priority component ratings, such as benefit, penalty, cost, and risk (each rated on a relative scale from a low of 1 to a high of 9).>
-
-Ability for the empathizer to recieve a call from a caller
-
-###### 2. Stimulus/Response Sequences
-<List the sequences of user actions and system responses that stimulate the behavior defined for this feature. These will correspond to the dialog elements associated with use cases.>
-
-Stimulus: Incoming call
-
-Response: Empathizer taking call
-
-###### 3. Functional Requirements
-<Itemize the detailed functional requirements associated with this feature. These are the software capabilities that must be present in order for the user to carry out the services provided by the feature, or to execute the use case. Include how the product should respond to anticipated error conditions or invalid inputs. Requirements should be concise, complete, unambiguous, verifiable, and necessary. Use “TBD” as a placeholder to indicate when necessary information is not yet available.>
-
-<Each requirement should be uniquely identified with a sequence number or a meaningful tag of some kind.>
-
-* **COM-2:** Communication solution for recieving a call between two people
-
-
-
-#### 3. Email with donation link sent to caller
+#### 2. Email with donation link sent to caller
 <State the feature name in just a few words.>
 
 ###### 1. Description and Priority
@@ -277,7 +254,7 @@ Response: An email is sent to the registered email address of the caller
 
 <Each requirement should be uniquely identified with a sequence number or a meaningful tag of some kind.>
 
-* **WEB-1:** Web page "donation form"
+* **MSG-1:** System sends an email message with a donation link to the caller
 
 
 
@@ -301,7 +278,8 @@ Response: After the donation has been made, the caller is redirected to a "thank
 
 <Each requirement should be uniquely identified with a sequence number or a meaningful tag of some kind.>
 
-* **WEB-2:** Web page "donation sent"
+* **WEB-1:** System presents a web page with a donation form
+* **WEB-2:** System presetns a web page with a thank you message
 
 
 
@@ -350,10 +328,11 @@ Response: Database updated so that information can be used in the future by admi
 #### 5.1 Performance Requirements
 <If there are performance requirements for the product under various circumstances, state them here and explain their rationale, to help the developers understand the intent and make suitable design choices. Specify the timing relationships for real time systems. Make such requirements as specific as possible. You may need to state performance requirements for individual functional requirements or features.>
 
-* Max 1000 callers connected at the same time
-* Max 2000 empathizers connected at the same time
+* **CON-1:** Max 1000 callers connected at the same time
+* **CON-2:** Max 2000 empathizers connected at the same time
+* **CON-3:** Max 10 administrators connected at the same time
 
-Version 2: These numbers will increase
+(Version 2: These numbers will increase)
 
 #### 5.2 Safety Requirements
 <Specify those requirements that are concerned with possible loss, damage, or harm that could result from the use of the product. Define any safeguards or actions that must be taken, as well as actions that must be prevented. Refer to any external policies or regulations that state safety issues that affect the product’s design or use. Define any safety certifications that must be satisfied.>
@@ -363,9 +342,9 @@ TODO
 #### 5.3 Security Requirements
 <Specify any requirements regarding security or privacy issues surrounding use of the product or protection of the data used or created by the product. Define any user identity authentication requirements. Refer to any external policies or regulations containing security issues that affect the product. Define any security or privacy certifications that must be satisfied.>
 
-* Caller email stored securely
-* Empathizer call information stored securely
-* User agreement to terms and conditions
+* **SEC-1:** Caller email stored securely
+* **SEC-2:** Empathizer call information stored securely
+* **SEC-3:** User agreement to terms and conditions
 
 Policies/regulations:
 * PCI compliance (for credit card information)
