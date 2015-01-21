@@ -60,6 +60,8 @@ Goals:
 
 ###### System overview
 
+**Product overview:**
+
 ![product overview](https://cloud.githubusercontent.com/assets/10245688/5824611/fcb0d13c-a0e5-11e4-98d9-73242f0f6917.png)
 
 The latest version of this document can be found *[here](https://docs.google.com/drawings/d/1hgZ-0tdPJqmyoK4unhMS8gfTUU0RVf4LiA3CCMuaJuQ/edit?usp=sharing)*
@@ -79,13 +81,15 @@ Also see *[this](https://docs.google.com/document/d/1_8-Cua7gF3qJ-RRYXt-lavWDeio
 
 ###### Interaction
 
-***NOTE: The following two pictures assumes skype, which we have not decided to use yet but are presented here because they give a good idea of the interactions we are looking for***
+**Before call:**
 
 ![before call](https://cloud.githubusercontent.com/assets/10245688/5824856/4dc8e568-a0e7-11e4-82f5-64ba1469ab0d.png)
 
+**After call:**
+
 ![after call donation](https://cloud.githubusercontent.com/assets/10245688/5824857/4de752a0-a0e7-11e4-85b2-4720b241e98c.png)
 
-The latest versions of these files can be found *[here](https://docs.google.com/drawings/d/12hOU9pnb-KRPLXShBbNHLvM_t3rNvWtYTpedPNwzLm8/edit?usp=sharing)* and *[here](https://docs.google.com/drawings/d/11gqkzMLTLrfhNChdpXUX40kKZHw8PI5NVm6USfZCCME/edit?usp=sharing)*
+The latest versions of these images can be found *[here](https://docs.google.com/drawings/d/12hOU9pnb-KRPLXShBbNHLvM_t3rNvWtYTpedPNwzLm8/edit?usp=sharing)* and *[here](https://docs.google.com/drawings/d/11gqkzMLTLrfhNChdpXUX40kKZHw8PI5NVm6USfZCCME/edit?usp=sharing)*
 
 
 #### 3. User Classes and Characteristics
@@ -149,11 +153,19 @@ Dependencies:
 
 ![registration](https://cloud.githubusercontent.com/assets/10245688/5825894/039a05be-a0ef-11e4-8585-897b92fdc5f4.png)
 
+**Login:**
+
 ![login](https://cloud.githubusercontent.com/assets/10245688/5825893/0380ffc4-a0ef-11e4-8647-74f2cbb9533a.png)
+
+**Communication interface:**
 
 ![communication_interface](https://cloud.githubusercontent.com/assets/10245688/5825943/6c11f282-a0ef-11e4-8694-54fc45146bae.png)
 
+**Email message:**
+
 ![email_message](https://cloud.githubusercontent.com/assets/10245688/5825723/e016c6e6-a0ed-11e4-8e7c-dd4ddf8edce6.png)
+
+**Donation message:**
 
 ![donation_form](https://cloud.githubusercontent.com/assets/10245688/5825607/f72eaaac-a0ec-11e4-88ab-0be95c708fef.png)
 
@@ -163,12 +175,20 @@ Dependencies:
 
 Registration and login interfaces as above, and also this:
 
+**Email form:**
+
 ![email_form](https://cloud.githubusercontent.com/assets/10245688/5825606/f71744ac-a0ec-11e4-9f16-6aa19a2c4662.png)
+
+(assuming as is the case in our prototype at the time of writing that the empathizer needs to do this manually and that we havn't found a way to fully automate this)
 
 
 ###### Admin interfaces
 
+**Call records:**
+
 ![call_records](https://cloud.githubusercontent.com/assets/10245688/5826202/2c8dfb9a-a0f1-11e4-876f-2663a39d1a11.png)
+
+**Settings:**
 
 ![settings](https://cloud.githubusercontent.com/assets/10245688/5826257/a9b8f3c2-a0f1-11e4-9d2f-921727e07ca1.png)
 
