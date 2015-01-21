@@ -3,7 +3,7 @@ Welcome! The table below shows various software activities and their status in o
 
 Activity | Status | wikipedia | Open issues | Templates/Checklists
 --- | --- | --- | --- | ---
-Requirements | Active | [*link*](http://en.wikipedia.org/wiki/Requirements_analysis) | -
+Requirements | [Version 0.1](https://github.com/EmpathyApp/EmpathyApp/wiki/Requirements) | [*link*](http://en.wikipedia.org/wiki/Requirements_analysis) | -
 UX design | Active | [*link*](http://en.wikipedia.org/wiki/User_experience_design) | [link](https://github.com/EmpathyApp/EmpathyApp/labels/ux%20design)
 Tech design | Active | [*link*](http://en.wikipedia.org/wiki/Software_design) | [link](https://github.com/EmpathyApp/EmpathyApp/labels/tech%20design)
 Construction | Active | [*link*](http://en.wikipedia.org/wiki/Software_construction) | [link](https://github.com/EmpathyApp/EmpathyApp/labels/construction) | [link](https://github.com/EmpathyApp/EmpathyApp/wiki/Construction-checklist)
