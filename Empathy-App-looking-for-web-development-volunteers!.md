@@ -6,6 +6,7 @@ We are looking for people with server-side experience or interest (please see sk
 The Empathy App project will connect trained empathizers via a webpage and/or smartphone to people in need of empathy
 
 ##### Project status
+
 Please see our github wiki main page
 
 https://github.com/EmpathyApp/EmpathyApp/wiki
