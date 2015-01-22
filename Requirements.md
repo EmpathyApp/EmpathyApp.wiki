@@ -14,6 +14,7 @@ This document is based on a template with this copyright: "Copyright © 1999 by 
 Name | Date | Reason For Changes | Version
 --- | --- | --- | ---
 Tord | 2014-01-20 | First version | 0.1
+Tord | 2014-01-22 | Minor style changes to subtitles | 0.1.1
 
 
 ## 1. Introduction
@@ -58,9 +59,7 @@ Goals:
 #### 1. Product Perspective
 <Describe the context and origin of the product being specified in this SRS. For example, state whether this product is a follow-on member of a product family, a replacement for certain existing systems, or a new, self-contained product. If the SRS defines a component of a larger system, relate the requirements of the larger system to the functionality of this software and identify interfaces between the two. A simple diagram that shows the major components of the overall system, subsystem interconnections, and external interfaces can be helpful.>
 
-###### System overview
-
-**Product overview:**
+**System overview:**
 
 ![product overview](https://cloud.githubusercontent.com/assets/10245688/5824611/fcb0d13c-a0e5-11e4-98d9-73242f0f6917.png)
 
@@ -79,13 +78,11 @@ Possibly: Connecting callers with empathizers through the standard phone system
 Also see *[this](https://docs.google.com/document/d/1_8-Cua7gF3qJ-RRYXt-lavWDeioxmVYAeJpJA6Q_l1k/edit?usp=sharing)* document written by Peijman
 
 
-###### Interaction
-
-**Before call:**
+**Before call interaction:**
 
 ![before call](https://cloud.githubusercontent.com/assets/10245688/5824856/4dc8e568-a0e7-11e4-82f5-64ba1469ab0d.png)
 
-**After call:**
+**After call interaction:**
 
 ![after call donation](https://cloud.githubusercontent.com/assets/10245688/5824857/4de752a0-a0e7-11e4-85b2-4720b241e98c.png)
 
@@ -143,7 +140,7 @@ Dependencies:
 #### 1. User Interfaces
 <Describe the logical characteristics of each interface between the software product and the users. This may include sample screen images, any GUI standards or product family style guides that are to be followed, screen layout constraints, standard buttons and functions (e.g., help) that will appear on every screen, keyboard shortcuts, error message display standards, and so on. Define the software components for which a user interface is needed. Details of the user interface design should be documented in a separate user interface specification.>
 
-###### Caller interfaces
+##### Caller interfaces
 
 **Front page:**
 
@@ -171,7 +168,7 @@ Dependencies:
 
 
 
-###### Empathizer interfaces
+##### Empathizer interfaces
 
 Registration and login interfaces as above, and also this:
 
@@ -182,7 +179,7 @@ Registration and login interfaces as above, and also this:
 (assuming as is the case in our prototype at the time of writing that the empathizer needs to do this manually and that we havn't found a way to fully automate this)
 
 
-###### Admin interfaces
+##### Admin interfaces
 
 **Call records:**
 
@@ -231,19 +228,19 @@ Web browsers:
 #### 1. Caller phone call to empathizer
 <State the feature name in just a few words.>
 
-###### 1. Description and Priority
+##### 1. Description and Priority
 <Provide a short description of the feature and indicate whether it is of High, Medium, or Low priority. You could also include specific priority component ratings, such as benefit, penalty, cost, and risk (each rated on a relative scale from a low of 1 to a high of 9).>
 
 Ability for the "caller" user to call an empathizer
 
-###### 2. Stimulus/Response Sequences
+##### 2. Stimulus/Response Sequences
 <List the sequences of user actions and system responses that stimulate the behavior defined for this feature. These will correspond to the dialog elements associated with use cases.>
 
 Stimulus: None
 
 Response: System finds an empathizer (if available) using a queue system as well as presence information, the call is then directed to this empathizer
 
-###### 3. Functional Requirements
+##### 3. Functional Requirements
 <Itemize the detailed functional requirements associated with this feature. These are the software capabilities that must be present in order for the user to carry out the services provided by the feature, or to execute the use case. Include how the product should respond to anticipated error conditions or invalid inputs. Requirements should be concise, complete, unambiguous, verifiable, and necessary. Use “TBD” as a placeholder to indicate when necessary information is not yet available.>
 
 <Each requirement should be uniquely identified with a sequence number or a meaningful tag of some kind.>
@@ -257,19 +254,19 @@ Response: System finds an empathizer (if available) using a queue system as well
 #### 2. Email with donation link sent to caller
 <State the feature name in just a few words.>
 
-###### 1. Description and Priority
+##### 1. Description and Priority
 <Provide a short description of the feature and indicate whether it is of High, Medium, or Low priority. You could also include specific priority component ratings, such as benefit, penalty, cost, and risk (each rated on a relative scale from a low of 1 to a high of 9).>
 
 An email that contains a message and a link to a donation page is sent to the caller after the call is completed. The link also contains information for setting the recommended donation amount
 
-###### 2. Stimulus/Response Sequences
+##### 2. Stimulus/Response Sequences
 <List the sequences of user actions and system responses that stimulate the behavior defined for this feature. These will correspond to the dialog elements associated with use cases.>
 
 Stimulus: End of call
 
 Response: An email is sent to the registered email address of the caller
 
-###### 3. Functional Requirements
+##### 3. Functional Requirements
 <Itemize the detailed functional requirements associated with this feature. These are the software capabilities that must be present in order for the user to carry out the services provided by the feature, or to execute the use case. Include how the product should respond to anticipated error conditions or invalid inputs. Requirements should be concise, complete, unambiguous, verifiable, and necessary. Use "TBD" as a placeholder to indicate when necessary information is not yet available.>
 
 <Each requirement should be uniquely identified with a sequence number or a meaningful tag of some kind.>
@@ -281,19 +278,19 @@ Response: An email is sent to the registered email address of the caller
 #### 4. Donation from caller
 <State the feature name in just a few words.>
 
-###### 1. Description and Priority
+##### 1. Description and Priority
 <Provide a short description of the feature and indicate whether it is of High, Medium, or Low priority. You could also include specific priority component ratings, such as benefit, penalty, cost, and risk (each rated on a relative scale from a low of 1 to a high of 9).>
 
 The caller gets a chance to donate an amount that is recommended, and can change this amount as well if she wants. Recommended amount is based on the length of the call, as well as a variable which can be set by an administrator
 
-###### 2. Stimulus/Response Sequences
+##### 2. Stimulus/Response Sequences
 <List the sequences of user actions and system responses that stimulate the behavior defined for this feature. These will correspond to the dialog elements associated with use cases.>
 
 Stimulus: Caller checking email inbox and clicking the donation link
 
 Response: After the donation has been made, the caller is redirected to a "thank you" page
 
-###### 3. Functional Requirements
+##### 3. Functional Requirements
 <Itemize the detailed functional requirements associated with this feature. These are the software capabilities that must be present in order for the user to carry out the services provided by the feature, or to execute the use case. Include how the product should respond to anticipated error conditions or invalid inputs. Requirements should be concise, complete, unambiguous, verifiable, and necessary. Use "TBD" as a placeholder to indicate when necessary information is not yet available.>
 
 <Each requirement should be uniquely identified with a sequence number or a meaningful tag of some kind.>
@@ -307,7 +304,7 @@ Response: After the donation has been made, the caller is redirected to a "thank
 #### 5. Empathizer call info stored
 <State the feature name in just a few words.>
 
-###### 1. Description and Priority
+##### 1. Description and Priority
 <Provide a short description of the feature and indicate whether it is of High, Medium, or Low priority. You could also include specific priority component ratings, such as benefit, penalty, cost, and risk (each rated on a relative scale from a low of 1 to a high of 9).>
 
 Call info is stored (for at least one month) so that the empathizer can get paid by the company (Empathy App) each month.
@@ -323,14 +320,14 @@ Additional information we'd like to store for stastistical purposes (to help set
 * Recommended donation amount that was presented to the user
 
 
-###### 2. Stimulus/Response Sequences
+##### 2. Stimulus/Response Sequences
 <List the sequences of user actions and system responses that stimulate the behavior defined for this feature. These will correspond to the dialog elements associated with use cases.>
 
 Stimulus: End of call
 
 Response: Database updated so that information can be used in the future by administrators
 
-###### 3. Functional Requirements
+##### 3. Functional Requirements
 <Itemize the detailed functional requirements associated with this feature. These are the software capabilities that must be present in order for the user to carry out the services provided by the feature, or to execute the use case. Include how the product should respond to anticipated error conditions or invalid inputs. Requirements should be concise, complete, unambiguous, verifiable, and necessary. Use "TBD" as a placeholder to indicate when necessary information is not yet available.>
 
 <Each requirement should be uniquely identified with a sequence number or a meaningful tag of some kind.>
@@ -382,7 +379,7 @@ TODO
 TODO
 
 * Peijman: CEO
-* Mica: CCO
+* Mica: COO
 * Tord: Volunteer coordinator
 
 #### 6. Other Requirements
@@ -406,5 +403,3 @@ See [[Abbreviations and explanations]]
 
 ### Appendix C: To Be Determined List
 <Collect a numbered list of the TBD (to be determined) references that remain in the SRS so they can be tracked to closure.>
-
-
