@@ -3,10 +3,10 @@ Welcome! The table below shows various software activities and their status in o
 
 Activity | Status | wikipedia | Open issues | Templates/Checklists
 --- | --- | --- | --- | ---
-Requirements | [Version 0.1](https://github.com/EmpathyApp/EmpathyApp/wiki/Requirements) | [*link*](http://en.wikipedia.org/wiki/Requirements_analysis) | -
+Requirements | [**Version 0.1**](https://github.com/EmpathyApp/EmpathyApp/wiki/Requirements) | [*link*](http://en.wikipedia.org/wiki/Requirements_analysis) | -
 UX design | Active | [*link*](http://en.wikipedia.org/wiki/User_experience_design) | [link](https://github.com/EmpathyApp/EmpathyApp/labels/ux%20design)
 Tech design | Active | [*link*](http://en.wikipedia.org/wiki/Software_design) | [link](https://github.com/EmpathyApp/EmpathyApp/labels/tech%20design)
-Construction | [Prototype](https://github.com/EmpathyApp/EmpathyApp/archive/master.zip) | [*link*](http://en.wikipedia.org/wiki/Software_construction) | [link](https://github.com/EmpathyApp/EmpathyApp/labels/construction) | [link](https://github.com/EmpathyApp/EmpathyApp/wiki/Construction-checklist)
+Construction | [**Prototype**](https://github.com/EmpathyApp/EmpathyApp/archive/master.zip) | [*link*](http://en.wikipedia.org/wiki/Software_construction) | [link](https://github.com/EmpathyApp/EmpathyApp/labels/construction) | [link](https://github.com/EmpathyApp/EmpathyApp/wiki/Construction-checklist)
 Testing | Not started | [*link*](http://en.wikipedia.org/wiki/Software_testing) | [link](https://github.com/EmpathyApp/EmpathyApp/labels/testing) | [bug report](https://github.com/EmpathyApp/EmpathyApp/wiki/Bug-reporting-template/_edit)
 Deployment | Not started | [*link*](http://en.wikipedia.org/wiki/Software_deployment) |  | [release](Release checklist)
 Maintenance | Not started | [*link*](http://en.wikipedia.org/wiki/Software_maintenance)
