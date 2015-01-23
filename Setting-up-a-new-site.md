@@ -10,6 +10,7 @@ Prerequisites: Access to cPanel (at arvixe) needed
 3. Create a new subdomain, please choose the name of a person known for his/her empathy (examples: mandela, kuanyin)
 
 
+
 ### Wordpress installation
 
 Prerequisites: Access to cPanel (at arvixe) needed
@@ -81,13 +82,13 @@ Pages -> Add new
 
 Please note: You will not see changes until the Empathy App plugin has been uploaded
 
-Title | Permalink | Shortcode (enter into page body after switching to "text" mode)
---- | --- | ---
-Home | Clear this field if possible | [skype skypenames="echo123, infinitytaal"]
-Email form | Doesn't need to be changed | [ea_email_form]
-Email sent | Doesn't need to be changed | [ea_email_sent]
-Donation form | Doesn't need to be changed | [ea_donation_form]
-Donation sent | Doesn't need to be changed | [ea_donation_sent]
+Title | Shortcode (enter into page body after switching to "text" mode)
+--- | ---
+Home | [skype skypenames="echo123, infinitytaal"]
+Email form | [ea_email_form]
+Email sent | [ea_email_sent]
+Donation form | [ea_donation_form]
+Donation sent | [ea_donation_sent]
 
 
 #### Customizing the appearance
