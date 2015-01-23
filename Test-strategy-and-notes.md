@@ -1,3 +1,8 @@
+Books:
+* **BWAFWP chapter**
+* Producing open source software chapter
+* PHP programming chapter
+
 OWASP:
 * https://www.owasp.org/
 * https://www.owasp.org/index.php/Appendix_A:_Testing_Tools
