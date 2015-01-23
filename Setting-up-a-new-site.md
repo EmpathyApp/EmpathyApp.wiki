@@ -29,6 +29,17 @@ Prerequisites: Access to cPanel (at arvixe) needed
   After the install is done don't forget to save login name and password plus all info that came in the email
 
 
+
+### FTP account creation
+
+1. Login with cPanel
+
+2. Choose "FTP Accounts"
+
+3. As login name use the name of the subdomain (*note: this naming standard is new and may not be the same for all other ftp accounts that can be seen in the list below the create fields*)
+
+
+
 ### Wordpress setup
 
 Prerequisites: The neat skype status v2/pro file
