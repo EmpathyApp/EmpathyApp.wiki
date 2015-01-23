@@ -275,7 +275,7 @@ Response: An email is sent to the registered email address of the caller
 
 
 
-#### 4. Donation from caller
+#### 3. Donation from caller
 <State the feature name in just a few words.>
 
 ##### 1. Description and Priority
@@ -301,7 +301,7 @@ Response: After the donation has been made, the caller is redirected to a "thank
 
 
 
-#### 5. Empathizer call info stored
+#### 4. Empathizer call info stored
 <State the feature name in just a few words.>
 
 ##### 1. Description and Priority
