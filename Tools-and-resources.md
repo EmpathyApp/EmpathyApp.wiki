@@ -26,3 +26,10 @@
   * putty
   * filezilla
   * gFTP
+
+#### Testing
+
+##### Security [1](https://addons.mozilla.org/en-US/firefox/collections/adammuntner/webappsec/)
+* User switching [1](https://addons.mozilla.org/en-US/firefox/addon/user-agent-switcher/)
+* Header tampering [1](https://addons.mozilla.org/en-US/firefox/addon/tamper-data/) [2](https://addons.mozilla.org/en-US/firefox/addon/modify-headers/)
+
