@@ -1,3 +1,4 @@
+Please note: The steps below describe the installation process *for the plugin but not the whole setup process* (which includes creating pages and adding shortcodes etc), for setup please see this document: [[Setting up a new site]]
 
 1. Download [the latest version](https://github.com/EmpathyApp/EmpathyApp/archive/master.zip) directly
   * (Alternatively: You can find the same file by going to the [code section](https://github.com/EmpathyApp/EmpathyApp) on github and clicking the button "Download ZIP")
