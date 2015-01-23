@@ -7,6 +7,7 @@ To be added as a contributor, please contact SunyataZero (Tord) who is volunteer
 * Read the [advertisement](https://github.com/EmpathyApp/EmpathyApp/wiki/Empathy-App-looking-for-web-development-volunteers!) for new people
 * Check out this [[Interactive overview]] (please contact SunyataZero(Tord) for admin access to a wp installation)
 * A tech-oriented intro can be found in the [readme file](https://github.com/EmpathyApp/EmpathyApp/blob/master/README.md)
+* Also, here are the [[Requirements]] specification
 
 
 #### What can I do to make helping out easier?
@@ -22,7 +23,7 @@ To be added as a contributor, please contact SunyataZero (Tord) who is volunteer
 * If you like, order [this book](http://shop.oreilly.com/product/0636920029380.do) about building web apps with wordpress as a platform
 
 
-#### What can i do right now?
+#### What can I do right now?
 
-* Or do code review of other parts of the code (it may be easier to learn when being active in the reading, and of course you might find important things that could be improved)
+* Do code review of of the code (it may be easier to learn when being active in the reading, and of course you might find important things that could be improved)
 * Take an unassigned issue from [this list](https://github.com/EmpathyApp/EmpathyApp/issues?q=is%3Aopen+is%3Aissue+-label%3A_security+-label%3A%22tech+design%22+-label%3A%22ux+design%22+no%3Aassignee)
