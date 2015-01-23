@@ -3,7 +3,7 @@ For a graphical overview, please scroll to the bottom of this text
 
 ### Prerequisites
 
-* Access to remote test server
+* Access to remote test or dev server
 * or: local
   * LAMP stack
   * Mail server
@@ -15,6 +15,8 @@ For a graphical overview, please scroll to the bottom of this text
 ### Testing area
 
 http://kuanyin.ihavearrived.org/
+
+(or if you have a remote dev account this works as well)
 
 
 ### Definitions
