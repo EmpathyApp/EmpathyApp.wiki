@@ -20,6 +20,15 @@ Testing types:
 * _____
 
 #### Security
+
+As soon as we have a payment/donate button we will be attacked more
+
+Reasons for securing the site:
+* Protecting against man-in-the-middle attacks for stripe credit card information
+* Protecting against manipulation of empathizer donation data
+* Protecting against privacy invasion for callers
+* Simply avoiding to having to take the site down
+
 * checklist: ---> https://www.owasp.org/index.php/Web_Application_Security_Testing_Cheat_Sheet
 * Tools: https://addons.mozilla.org/en-US/firefox/collections/adammuntner/webappsec/
 
