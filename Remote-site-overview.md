@@ -1,12 +1,13 @@
 Name | Booked by | Function | Notes
 --- | --- | --- | --- | ---
+www.empathyapp.org | N/A | Production site |
 mandela.ihavearrived.org | Peijman | For theme experimentation |
-kuanyin.ihavearrived.org | No-one | Demo site |
-garshin.ihavearrived.org | Prashanth | Developer site | ftp account and setup admin user added
-gorky.ihavearrived.org | Christine | Developer site | ftp account setup and admin user added
-tolstoy.ihavearrived.org | Sebastian | Developer site | ftp account setup and admin user added
+kuanyin.ihavearrived.org | N/A | Demo site |
+garshin.ihavearrived.org | Prashanth | Developer site
+gorky.ihavearrived.org | Christine | Developer site
+tolstoy.ihavearrived.org | Sebastian | Developer site
+avalokita.ihavearrived.org | Kracekumar | Developer site |
 coetzee.ihavearrived.org | Tord | Developer site |
-www.empathyapp.org | No-one | Production site, "real" site |
 
 See also [[Setting up a new site]]
 
