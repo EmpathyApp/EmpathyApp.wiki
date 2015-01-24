@@ -133,9 +133,3 @@ TODO
 Simple version: Disable the plugin and remove all the files
 
 Removing the files will not remove db tables
-
-
-#### Appendix C: Setting up an FTP account
-
-TODO
-
