@@ -7,6 +7,7 @@ garshin.ihavearrived.org | Prashanth | Developer site
 gorky.ihavearrived.org | Christine | Developer site
 tolstoy.ihavearrived.org | Sebastian | Developer site
 avalokita.ihavearrived.org | Kracekumar | Developer site |
+dalailama.ihavearrived.org | Lesley | Developer site |
 coetzee.ihavearrived.org | Tord | Developer site |
 
 See also [[Setting up a new site]]
