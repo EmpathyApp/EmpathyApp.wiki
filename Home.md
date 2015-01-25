@@ -1,8 +1,8 @@
 #### What is happening in the project?
 Welcome! The table below shows various software activities and their status in our project and also contains useful links. Another way to get overview of the project is to check [the milestones page](https://github.com/EmpathyApp/EmpathyApp/milestones)
 
-Activity | Status | wikipedia | Open issues | Templates/Checklists
---- | --- | --- | --- | ---
+Activity | Status | wikipedia | Open issues | Templates/Checklists | Docs directory
+--- | --- | --- | --- | --- | ---
 Requirements | [**Version 0.1**](https://github.com/EmpathyApp/EmpathyApp/wiki/Requirements) | [*link*](http://en.wikipedia.org/wiki/Requirements_analysis) | -
 UX design | Active | [*link*](http://en.wikipedia.org/wiki/User_experience_design) | [link](https://github.com/EmpathyApp/EmpathyApp/labels/ux%20design)
 Tech design | Active | [*link*](http://en.wikipedia.org/wiki/Software_design) | [link](https://github.com/EmpathyApp/EmpathyApp/labels/tech%20design)
