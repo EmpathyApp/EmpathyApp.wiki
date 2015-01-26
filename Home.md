@@ -34,12 +34,16 @@ SunyataZero (Tord) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/23) 
 sebaste | - | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/sebaste) | [link](https://github.com/sebaste) | GMT+1 | Code review php+js
 Peijman | - | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/Peijman) | [link](https://github.com/Peijman) | GMT-8 | CEO, ux design
 Prashanth | [link](https://github.com/EmpathyApp/EmpathyApp/issues/44) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/Peijman) | [link](https://github.com/prashanthr) | GMT-6 | Volunteer, Programming php+js, Code Reviews
+Christine |
+Krachkumar | 
+Bob |
+Elvin |
 
 
 #### Want to help out?
-* Some help [[Getting started]]
-* A tech-oriented intro can be found in the [readme file](https://github.com/EmpathyApp/EmpathyApp/blob/master/README.md)
-* If you know of anyone else who could be interested please send them this ad: [[Empathy-App-looking-for-web-development-volunteers!]]
+* Some help [Getting started](https://github.com/EmpathyApp/EmpathyApp/blob/master/docs/intro/getting-started.md)
+* A tech-oriented overview can be found in the [readme file](https://github.com/EmpathyApp/EmpathyApp/blob/master/README.md)
+* If you know of anyone else who could be interested please send them [this ad](https://github.com/EmpathyApp/EmpathyApp/blob/master/docs/misc/advertisement-for-devs.md)
 
 ##### How can I choose an issue to work on?
 * Here is a list of [filtered issues](https://github.com/EmpathyApp/EmpathyApp/issues?q=is%3Aopen+is%3Aissue+-label%3A_security+-label%3A%22tech+design%22+-label%3A%22ux+design%22+no%3Aassignee) to make it easier to find a good issue to work on
