@@ -1,0 +1,62 @@
+
+#### 1. Email with login/access info
+
+You will recieve an email looking something like this
+
+
+```
+> Hi!
+> I have now set up a remote dev site if you should need it at
+> {subdomain}.ihavearrived.org
+> 
+> FTP access:
+> User name: {subdomain}@ihavearrived.org
+> Password: {ftp password}
+> 
+> Here's also an overview of the different subdomains we use:
+> https://github.com/EmpathyApp/EmpathyApp/wiki/Remote-site-booking-and-overview
+> 
+> 
+> Some installation details from the wordpress install:
+> 
+> Path : /home/sunyata/public_html/{subdomain}
+> URL : http://{subdomain}.ihavearrived.org
+> Admin URL : http://{subdomain}.ihavearrived.org/wp-admin/
+> MySQL Database : {db name}
+> MySQL DB User : {db name}
+> MySQL DB Host : localhost
+> MySQL DB Password : {db password}
+> Auto Upgrade : Disabled
+> Automated Backups : Disabled
+> Time of Installation : January 23, 2015, 12:17 pm
+> 
+> If you need access to the db please use the mysql login details from above to log in here:
+> http://ihavearrived.org/sidu/
+> 
+> Kind Regards,
+> Tord
+```
+
+You may also have recieved another email like this (if not the same info will be included in the email above):
+```
+> Username: h_seldon
+> Password: {wordpress admin password}
+> http://{subdomain}.ihavearrived.org/wp-login.php
+```
+
+In summary, you now have access to:
+* ftp account 
+* database
+* admin login
+
+--
+
+A few things to note:
+* The login to access the db is from the main domain name (not the subdomain)
+* The same is true for the 
+* The name of the db and the db user name are the same
+
+
+
+#### 2. 
+
