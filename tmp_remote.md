@@ -1,5 +1,5 @@
 
-#### 1. Email with login/access info
+#### 1. Getting an email with login/access info
 
 You will recieve an email looking something like this
 
@@ -58,5 +58,19 @@ A few things to note:
 
 
 
-#### 2. 
+#### 2. Using the ftp login details to access the dev site
+
+**Example 1: Filezilla**
+
+![fz_remote_ftp](fz_remote_ftp.png)
+
+**Example 2: NetBeans**
+
+![nb_remote_ftp_1](_img/nb_remote_ftp_1.png)
+
+![nb_remote_ftp_2](_img/nb_remote_ftp_2.png)
+
+![nb_remote_ftp_3](_img/nb_remote_ftp_3.png)
+
+![nb_remote_ftp_4](_img/nb_remote_ftp_4.png)
 
