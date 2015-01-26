@@ -60,15 +60,21 @@ A few things to note:
 
 #### 2. Using the ftp login details to access the dev site
 
-**Example 1: Filezilla**
+##### Example 1: Filezilla
 
 ![fz_remote_ftp](fz_remote_ftp.png)
 
-**Example 2: NetBeans**
+##### Example 2: NetBeans
+
+###### Setup
 
 ![nb_remote_ftp_1](_img/nb_remote_ftp_1.png)
 
+Clicking on "Manage" we get this window:
+
 ![nb_remote_ftp_2](_img/nb_remote_ftp_2.png)
+
+###### Uploading to remote site
 
 ![nb_remote_ftp_3](_img/nb_remote_ftp_3.png)
 
