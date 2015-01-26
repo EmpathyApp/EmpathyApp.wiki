@@ -1,7 +1,4 @@
 
-***WIKI LOCKED, WORKING ON TRANSFERRING TO DOCS IN SOURCE, PLEASE DO NOT UPDATE WIKI***
-
-
 #### What is happening in the project?
 Welcome! The table below shows various software activities and their status in our project and also contains useful links. Another way to get overview of the project is to check [the milestones page](https://github.com/EmpathyApp/EmpathyApp/milestones)
 
