@@ -9,6 +9,7 @@ tolstoy.ihavearrived.org | Sebastian | Developer site
 avalokita.ihavearrived.org | Kracekumar | Developer site |
 dalailama.ihavearrived.org | Lesley | Developer site |
 gandhi.ihavearrived.org | Bob | Developer site |
+peacepilgrim.ihavearrived.org | Bob | Developer site |
 coetzee.ihavearrived.org | Tord | Developer site |
 
 See also [Setting up a new site](https://github.com/EmpathyApp/EmpathyApp/blob/master/docs/howto/setting-up-a-new-site.md)
