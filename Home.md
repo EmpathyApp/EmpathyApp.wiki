@@ -10,7 +10,7 @@ Activity | Status | Open issues | Templates/Checklists | Docs directory
 [*Construction*](http://en.wikipedia.org/wiki/Software_construction) | [**Prototype**](https://github.com/EmpathyApp/EmpathyApp/archive/master.zip) | [link](https://github.com/EmpathyApp/EmpathyApp/labels/construction) | [link](https://github.com/EmpathyApp/EmpathyApp/wiki/Construction-checklist)
 [*Testing*](http://en.wikipedia.org/wiki/Software_testing) | Not started | [link](https://github.com/EmpathyApp/EmpathyApp/labels/testing) | [bug report](https://github.com/EmpathyApp/EmpathyApp/wiki/Bug-reporting-template/_edit)
 [*Deployment*](http://en.wikipedia.org/wiki/Software_deployment) | Not started | | [release](Release checklist)
-Maintenance | Not started | [*link*](http://en.wikipedia.org/wiki/Software_maintenance)
+[*Maintenance*](http://en.wikipedia.org/wiki/Software_maintenance) | Not started |
 
 
 Here are a couple of supporting activites:
@@ -37,7 +37,9 @@ Person | Personal todo | Assigned issues | Timezone | Cares for
 Christine |
 Krachkumar | 
 Bob |
+Lesley |
 Elvin |
+
 
 
 #### Want to help out?
