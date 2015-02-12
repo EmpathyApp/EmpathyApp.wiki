@@ -28,10 +28,10 @@ All issue labels that don't have a prefix sign are mapped to the table above, th
 
 #### What are the team members up to?
 
-Person | Personal todo | Assigned issues | Timezone | Cares for
+Person | Personal todo | Assigned issues | Timezone | Tech Roles
 --- | --- | --- | --- | --- | ---
-[SunyataZero (Tord)](https://github.com/SunyataZero) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/23) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/SunyataZero) | GMT+1 | Volunteer coordination, tech design, test strategy
-[sebaste](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/sebaste) | - | [link](https://github.com/sebaste) | GMT+1 | Documentation manager, JS coder
+[SunyataZero (Tord)](https://github.com/SunyataZero) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/23) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/SunyataZero) | GMT+1 | tech design
+[sebaste](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/sebaste) | - | [link](https://github.com/sebaste) | GMT+1 | JS coding
 [Peijman](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/Peijman) | - | [link](https://github.com/Peijman) | GMT-8 | CEO, Web page design
 [Prashanth](https://github.com/prashanthr) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/44) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/prashanthr) | GMT-6 | PHP programming
 Christine |
@@ -39,6 +39,17 @@ Krachkumar |
 Bob |
 Lesley |
 Elvin |
+
+[Mgt Role](https://github.com/EmpathyApp/EmpathyApp/tree/master/docs/ways-of-working) | Person assigned | Notes
+--- | --- | ---
+Issue list mgr | Unassigned | Prash starts 16 feb
+Site mgr | Tord | Tord manages (at least) the dev sites
+Security mgr | Tord | Tord for now, may change soon
+Documentation mgr | Sebastian |
+Quality Assurance (QA) mgr | Tord | Anyone who wants this, please contact Tord (@SunyataZero)
+CEO | Peijman |
+COO | Mica | COO: Chief operating officer
+Volunteer coordination | Tord |
 
 [Click here to see all teams](https://github.com/orgs/EmpathyApp/teams)
 
