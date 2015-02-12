@@ -40,6 +40,9 @@ Bob |
 Lesley |
 Elvin |
 
+
+##### Management roles
+
 [Mgt Role](https://github.com/EmpathyApp/EmpathyApp/tree/master/docs/ways-of-working) | Person assigned | Notes
 --- | --- | ---
 Issue list mgr | Unassigned | Prash starts 16 feb
@@ -51,7 +54,7 @@ CEO | Peijman |
 COO | Mica | COO: Chief operating officer
 Volunteer coordinator | Tord |
 
-[Click here to see all teams](https://github.com/orgs/EmpathyApp/teams)
+[**Click here to see all teams**](https://github.com/orgs/EmpathyApp/teams)
 
 
 #### Want to help out?
