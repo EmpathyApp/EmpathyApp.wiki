@@ -32,7 +32,7 @@ Person | Personal todo | Assigned issues | Timezone | Tech Roles
 --- | --- | --- | --- | --- | ---
 [SunyataZero (Tord)](https://github.com/SunyataZero) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/23) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/SunyataZero) | GMT+1 | tech design
 [sebaste](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/sebaste) | - | [link](https://github.com/sebaste) | GMT+1 | JS coding
-[Peijman](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/Peijman) | - | [link](https://github.com/Peijman) | GMT-8 | CEO, Web page design
+[Peijman](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/Peijman) | - | [link](https://github.com/Peijman) | GMT-8 | UX design
 [Prashanth](https://github.com/prashanthr) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/44) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/prashanthr) | GMT-6 | PHP programming
 Christine |
 Krachkumar | 
@@ -49,7 +49,7 @@ Documentation mgr | Sebastian |
 Quality Assurance (QA) mgr | Tord | Anyone who wants this, please contact Tord (@SunyataZero)
 CEO | Peijman |
 COO | Mica | COO: Chief operating officer
-Volunteer coordination | Tord |
+Volunteer coordinator | Tord |
 
 [Click here to see all teams](https://github.com/orgs/EmpathyApp/teams)
 
