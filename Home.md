@@ -53,6 +53,7 @@ Quality Assurance (QA) mgr | Unassigned | Anyone who wants this, please contact 
 CEO | Peijman |
 COO | Mica | COO: Chief operating officer
 Volunteer coordinator | Tord |
+Developer support person | Tord |
 
 [**Click here to see all teams**](https://github.com/orgs/EmpathyApp/teams)
 
