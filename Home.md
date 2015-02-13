@@ -49,7 +49,7 @@ Issue list mgr | Unassigned | Prash starts 16 feb
 Site mgr | Tord | Tord manages (at least) the dev sites
 Security mgr | Tord | Tord for now, may change soon
 Documentation mgr | Sebastian |
-Quality Assurance (QA) mgr | Tord | Anyone who wants this, please contact Tord (@SunyataZero)
+Quality Assurance (QA) mgr | Unassigned | Anyone who wants this, please contact Tord (@SunyataZero)
 CEO | Peijman |
 COO | Mica | COO: Chief operating officer
 Volunteer coordinator | Tord |
