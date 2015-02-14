@@ -54,8 +54,7 @@ Documentation mgr | Sebastian |
 Quality Assurance (QA) mgr | *Unassigned* | Anyone who wants this, please contact Tord (@SunyataZero)
 CEO | Peijman |
 COO | Mica | COO: Chief operating officer
-Volunteer coordinator | Tord |
-Developer support person | Tord |
+Volunteer coordinator and dev support | Tord |
 
 
 ##### Other links
