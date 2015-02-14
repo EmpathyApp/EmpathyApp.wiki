@@ -28,6 +28,8 @@ All issue labels that don't have a prefix sign are mapped to the table above, th
 
 #### What are the team members up to?
 
+##### Overview
+
 Person | Personal todo | Assigned issues | Timezone | Tech Roles
 --- | --- | --- | --- | --- | ---
 [SunyataZero (Tord)](https://github.com/SunyataZero) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/23) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/SunyataZero) | GMT+1 | tech design
@@ -55,7 +57,12 @@ COO | Mica | COO: Chief operating officer
 Volunteer coordinator | Tord |
 Developer support person | Tord |
 
-[**Click here to see all teams**](https://github.com/orgs/EmpathyApp/teams)
+
+##### Other links
+
+* [GitHub Teams](https://github.com/orgs/EmpathyApp/teams)
+* [GitHub Pulse](https://github.com/EmpathyApp/EmpathyApp/pulse)
+* [GitHub Graphs](https://github.com/EmpathyApp/EmpathyApp/graphs)
 
 
 #### Want to help out?
