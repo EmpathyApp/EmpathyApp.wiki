@@ -48,7 +48,8 @@ Elvin |
 [Mgt Role](https://github.com/EmpathyApp/EmpathyApp/tree/master/docs/ways-of-working) | Person assigned | Notes
 --- | --- | ---
 Issue list mgr | Unassigned | Prash starts 16 feb
-Site mgr | Tord | Tord manages (at least) the dev sites
+Site mgr ihavearrived.org | Tord | For the subdomains (main domain is Tord's personal home page)
+Site mgr empathyapp.org | *Unassigned*
 Security mgr | Tord | Tord for now, may change soon
 Documentation mgr | Sebastian |
 Quality Assurance (QA) mgr | *Unassigned* | Anyone who wants this, please contact Tord (@SunyataZero)
