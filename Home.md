@@ -30,12 +30,13 @@ All issue labels that don't have a prefix sign are mapped to the table above, th
 
 ##### Overview
 
-Person | Personal todo | Assigned issues | Timezone | Tech Roles
+Person | Personal todo | Assigned issues | Timezone | Tech Roles/Skills
 --- | --- | --- | --- | --- | ---
-[SunyataZero (Tord)](https://github.com/SunyataZero) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/23) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/SunyataZero) | GMT+1 | tech design
-[sebaste](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/sebaste) | - | [link](https://github.com/sebaste) | GMT+1 | JS coding
+[Tord](https://github.com/SunyataZero) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/23) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/SunyataZero) | GMT+1 | tech design
+[Sebastian](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/sebaste) | - | [link](https://github.com/sebaste) | GMT+1 | JS coding
 [Peijman](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/Peijman) | - | [link](https://github.com/Peijman) | GMT-8 | UX design
 [Prashanth](https://github.com/prashanthr) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/44) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/prashanthr) | GMT-6 | PHP programming
+[Niharika](https://github.com/Niharika29) | - | - | GMT+5.5 | PHP programming
 Christine |
 Krachkumar | 
 Bob |
