@@ -1,11 +1,11 @@
 Name | Booked by | Function | Notes
 --- | --- | --- | --- | ---
 www.empathyapp.org | N/A | Production site |
-mandela.ihavearrived.org | Peijman | For theme experimentation |
+mandela.ihavearrived.org | Ahmed | Developer site |
 kuanyin.ihavearrived.org | N/A | Demo site |
-garshin.ihavearrived.org | Prashanth | Developer site
-gorky.ihavearrived.org | Christine | Developer site
-tolstoy.ihavearrived.org | Sebastian | Developer site
+garshin.ihavearrived.org | Prashanth | Developer site |
+gorky.ihavearrived.org | Christine | Developer site |
+tolstoy.ihavearrived.org | Sebastian | Developer site |
 avalokita.ihavearrived.org | Niharika | Developer site |
 dalailama.ihavearrived.org | Lesley | Developer site |
 gandhi.ihavearrived.org | Bob | Developer site |
