@@ -20,10 +20,8 @@ Activity | Open issues | Templates/Checklists
 [*Bug fixing*](http://en.wikipedia.org/wiki/Debugging) | [link](https://github.com/EmpathyApp/EmpathyApp/labels/bug) | [problem solving](https://github.com/EmpathyApp/EmpathyApp/blob/master/docs/templates/problem-solving.md)
 [*Documentation*](http://en.wikipedia.org/wiki/Software_documentation) | [link](https://github.com/EmpathyApp/EmpathyApp/labels/documentation) |
 
-
-All issue labels that don't have a prefix sign are mapped to the table above, the others are:
-**[_priority](https://github.com/EmpathyApp/EmpathyApp/labels/_priority)**, 
-[_security](https://github.com/EmpathyApp/EmpathyApp/labels/_security)
+Also here are all the issues that are prioritized:
+**[_priority](https://github.com/EmpathyApp/EmpathyApp/labels/_priority)**
 
 
 #### What are the team members up to?
@@ -37,6 +35,7 @@ Person | Personal todo | Assigned issues | Timezone | Tech Roles/Skills
 [Peijman](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/Peijman) | - | [link](https://github.com/Peijman) | GMT-8 | UX design
 [Prashanth](https://github.com/prashanthr) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/44) | [link](https://github.com/EmpathyApp/EmpathyApp/issues/assigned/prashanthr) | GMT-6 | PHP programming
 [Niharika](https://github.com/Niharika29) | - | - | GMT+5.5 | PHP programming
+[Ahmed](https://github.com/Ahmed-Elhady-Mohamed) | - | - | GMT+2 | Security
 Christine |
 Krachkumar | 
 Bob |
