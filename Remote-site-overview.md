@@ -1,6 +1,6 @@
 Name | Booked by | Function | Notes
 --- | --- | --- | --- | ---
-www.empathyapp.org | N/A | Production site |
+www.empathyapp.org | N/A | *Production site* |
 mandela.ihavearrived.org | Ahmed | Developer site |
 kuanyin.ihavearrived.org | N/A | Demo site |
 garshin.ihavearrived.org | Prashanth | Developer site |
