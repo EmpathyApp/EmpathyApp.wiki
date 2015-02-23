@@ -1,6 +1,6 @@
 Test case | TC+EA ver | Result | Browser/OS | Tester
 --------- | --------- | ------ | ---------- | ------
-[tcf-registration](https://github.com/EmpathyApp/EmpathyApp/blob/master/manual-testing/tcf-registration.md) | [b9466cb](https://github.com/EmpathyApp/EmpathyApp/commit/b9466cb24459aa35f17ac5ba7c1c5190d25031d6) | only an example | Firefox/Linux | Tord
+[tcf-registration](https://github.com/EmpathyApp/EmpathyApp/blob/master/manual-testing/tcf-registration.md) | [b9466cb](https://github.com/EmpathyApp/EmpathyApp/commit/b9466cb24459aa35f17ac5ba7c1c5190d25031d6) | only an example | Firefox 35.0.1/Lubuntu 14.10 | Tord
 *Please fill in with more tests!* <3 |
 
 Notes on how this table can be used:
