@@ -4,11 +4,11 @@ Welcome! The table below shows various software activities and their status in o
 
 Activity | Status | Open issues | Templates/Checklists | Docs directory
 --- | --- | --- | --- | ---
-[*Requirements*](http://en.wikipedia.org/wiki/Requirements_analysis) | [**Version 0.1.3**](https://github.com/EmpathyApp/EmpathyApp/blob/master/docs/planning/requirements-spec.md) | -
+[*Requirements*](http://en.wikipedia.org/wiki/Requirements_analysis) | [Version 0.1.3](https://github.com/EmpathyApp/EmpathyApp/blob/master/docs/planning/requirements-spec.md) | -
 [*UX design*](http://en.wikipedia.org/wiki/User_experience_design) | Active | [link](https://github.com/EmpathyApp/EmpathyApp/labels/ux%20design)
-[*Tech design*](http://en.wikipedia.org/wiki/Software_design) | Completed | [link](https://github.com/EmpathyApp/EmpathyApp/labels/tech%20design)
-[*Construction*](http://en.wikipedia.org/wiki/Software_construction) | [**Alpha version**](https://github.com/EmpathyApp/EmpathyApp/archive/master.zip) | [link](https://github.com/EmpathyApp/EmpathyApp/labels/construction) | [link](https://github.com/EmpathyApp/EmpathyApp/wiki/Construction-checklist)
-[*Testing*](http://en.wikipedia.org/wiki/Software_testing) | [Started](https://github.com/EmpathyApp/EmpathyApp/wiki/Test-record) | [link](https://github.com/EmpathyApp/EmpathyApp/labels/testing) | [bug report](https://github.com/EmpathyApp/EmpathyApp/wiki/Bug-reporting-template/_edit)
+[*Tech design*](http://en.wikipedia.org/wiki/Software_design) | [Completed](https://github.com/EmpathyApp/EmpathyApp/tree/master/docs/planning) | [link](https://github.com/EmpathyApp/EmpathyApp/labels/tech%20design)
+[*Construction*](http://en.wikipedia.org/wiki/Software_construction) | [**Beta version**](https://github.com/EmpathyApp/EmpathyApp/archive/master.zip) | [link](https://github.com/EmpathyApp/EmpathyApp/labels/construction) | [link](https://github.com/EmpathyApp/EmpathyApp/wiki/Construction-checklist)
+[*Testing*](http://en.wikipedia.org/wiki/Software_testing) | [**Started**](https://github.com/EmpathyApp/EmpathyApp/wiki/Test-record) | [link](https://github.com/EmpathyApp/EmpathyApp/labels/testing) | [bug report](https://github.com/EmpathyApp/EmpathyApp/wiki/Bug-reporting-template/_edit)
 [*Deployment*](http://en.wikipedia.org/wiki/Software_deployment) | Started | | [release](Release checklist)
 [*Maintenance*](http://en.wikipedia.org/wiki/Software_maintenance) | Not started |
 
