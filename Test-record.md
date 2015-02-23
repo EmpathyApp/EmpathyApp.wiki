@@ -1,3 +1,9 @@
+Reviewed by:
+* Tord
+
+
+[**Way of working for testers**](https://github.com/EmpathyApp/EmpathyApp/blob/master/docs/ways-of-working/tester.md)
+
 
 ### Test record
 
