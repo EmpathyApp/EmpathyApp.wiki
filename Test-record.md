@@ -1,7 +1,7 @@
 Test case | TC+EA ver | Result | Browser/OS | Tester
 --------- | --------- | ------ | ---------- | ------
 [tcf-registration](https://github.com/EmpathyApp/EmpathyApp/blob/master/manual-testing/tcf-registration.md) | [b9466cb](https://github.com/EmpathyApp/EmpathyApp/commit/b9466cb24459aa35f17ac5ba7c1c5190d25031d6) | ~~only an example~~ | Firefox/Linux | Tord
-*Please fill in with more tests!* <3
+*Please fill in with more tests!* <3 |
 
 Please note:
 * The version of the TC and EA is the same since each git commit specifies a global version. *Therefore it is important that the test case and the Empathy App version that you use are matching.*
