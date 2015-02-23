@@ -1,3 +1,6 @@
+
+### Test record
+
 Test case | TC+EA ver | Result | Browser/OS | Tester
 --------- | --------- | ------ | ---------- | ------
 [tcf-registration](https://github.com/EmpathyApp/EmpathyApp/blob/master/manual-testing/tcf-registration.md) | [b9466cb](https://github.com/EmpathyApp/EmpathyApp/commit/b9466cb24459aa35f17ac5ba7c1c5190d25031d6) | only an example | FF35.0.1/Lubuntu14.10 | Tord
@@ -12,7 +15,7 @@ Notes on how this table can be used:
   * Ex 2: you can link to detailed test results for a failed test
 
 
-#### Test areas and testers
+### Test areas and testers
 
 Please note that *any person is welcome to update the documentation and to run tests,* this is only to give an overview
 
@@ -22,3 +25,17 @@ Functionality | Tord          | Peijman
 Load          | Tord          | Tord
 Security      |               |
 Usability     | Peijman       | Peijman
+
+
+### Test suite: Functionality
+
+1. tcf-registration
+2. tcf-login
+3. tcf-nss
+4. tcf-send-email
+5. tcf-donate
+
+
+### Test suite: 
+
+
