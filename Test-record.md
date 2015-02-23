@@ -10,3 +10,15 @@ Notes on how this table can be used:
 * If you need to give details about the test run you can use results column and link to another wiki page
   * Ex 1: you can link to a detailed test protocol
   * Ex 2: you can link to detailed test results for a failed test
+
+
+#### Test areas and testers
+
+Please note that *any person is welcome to update the documentation and to run tests,* this is only to give an overview
+
+Area          | TC doc writer | Testers
+------------- | ------------- | -------
+Functionality | Tord          | Peijman
+Load          | Tord          | Tord
+Security      |               |
+Usability     | Peijman       | Peijman
