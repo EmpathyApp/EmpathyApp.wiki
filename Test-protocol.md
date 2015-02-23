@@ -1,28 +1,13 @@
-***Unfinished***
 
-This article is divided into three sections, one for each main [level of testing](http://en.wikipedia.org/wiki/Software_testing#Testing_levels). These are technical tests and other tests may be important as well, like usability testing, but they are not covered here at present at least
-
-### Unit tests [(w)](http://en.wikipedia.org/wiki/Unit_testing)
-Test case | Completed tests | Notes
---- | --- | ---
+Please note: The version of the TC and EA is the same _____________
+This also makes it unnecessary to give the time when the test was run
 
 
-TODO
+Test case | TC+EA ver | Result | Browser/OS | Tester | Notes
+--------- | --------- | ------ | ---------- | ------ | -----
+[tcf-registration](https://github.com/EmpathyApp/EmpathyApp/blob/master/manual-testing/tcf-registration.md) | [b9466cb](https://github.com/EmpathyApp/EmpathyApp/commit/b9466cb24459aa35f17ac5ba7c1c5190d25031d6) | This is only an example | Firefox/Linux | Tord | qwerty
 
-### Integration tests [(w)](http://en.wikipedia.org/wiki/Integration_testing)
-Test case | Completed tests | Notes
---- | --- | ---
+[Registration](EmpathyApp/manual-testing/tcf-registration.md) | Not run | N/A |
 
-### System tests [(w)](http://en.wikipedia.org/wiki/System_testing)
-Test case | Completed tests | Notes
---- | --- | ---
-Registration | [[Not run|stce registration]] | User, empathizer
-Logging in | |
-Calling | | user calling and empathizer recieving call
-Donation | | stripe
 
-### Other tests
-Test case | Completed tests | Notes
---- | --- | ---
-Backup and restore | [[Not run|_____backup and restore]] |
-SQL injection | |
+Other columns: req-mapping, tc-version (git hash), type
