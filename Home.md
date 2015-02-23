@@ -6,10 +6,10 @@ Activity | Status | Open issues | Templates/Checklists | Docs directory
 --- | --- | --- | --- | ---
 [*Requirements*](http://en.wikipedia.org/wiki/Requirements_analysis) | [**Version 0.1.3**](https://github.com/EmpathyApp/EmpathyApp/blob/master/docs/planning/requirements-spec.md) | -
 [*UX design*](http://en.wikipedia.org/wiki/User_experience_design) | Active | [link](https://github.com/EmpathyApp/EmpathyApp/labels/ux%20design)
-[*Tech design*](http://en.wikipedia.org/wiki/Software_design) | Active | [link](https://github.com/EmpathyApp/EmpathyApp/labels/tech%20design)
+[*Tech design*](http://en.wikipedia.org/wiki/Software_design) | Completed | [link](https://github.com/EmpathyApp/EmpathyApp/labels/tech%20design)
 [*Construction*](http://en.wikipedia.org/wiki/Software_construction) | [**Alpha version**](https://github.com/EmpathyApp/EmpathyApp/archive/master.zip) | [link](https://github.com/EmpathyApp/EmpathyApp/labels/construction) | [link](https://github.com/EmpathyApp/EmpathyApp/wiki/Construction-checklist)
-[*Testing*](http://en.wikipedia.org/wiki/Software_testing) | Not started | [link](https://github.com/EmpathyApp/EmpathyApp/labels/testing) | [bug report](https://github.com/EmpathyApp/EmpathyApp/wiki/Bug-reporting-template/_edit)
-[*Deployment*](http://en.wikipedia.org/wiki/Software_deployment) | Not started | | [release](Release checklist)
+[*Testing*](http://en.wikipedia.org/wiki/Software_testing) | [Started](https://github.com/EmpathyApp/EmpathyApp/wiki/Test-record) | [link](https://github.com/EmpathyApp/EmpathyApp/labels/testing) | [bug report](https://github.com/EmpathyApp/EmpathyApp/wiki/Bug-reporting-template/_edit)
+[*Deployment*](http://en.wikipedia.org/wiki/Software_deployment) | Started | | [release](Release checklist)
 [*Maintenance*](http://en.wikipedia.org/wiki/Software_maintenance) | Not started |
 
 
@@ -47,7 +47,8 @@ Elvin |
 
 [Mgt Role](https://github.com/EmpathyApp/EmpathyApp/tree/master/docs/ways-of-working) | Person assigned | Notes
 --- | --- | ---
-Issue list mgr | Unassigned | Prash starts 16 feb
+Release mgr | |
+Issue list mgr | Prash |
 Site mgr ihavearrived.org | Tord | For the subdomains (main domain is Tord's personal home page)
 Site mgr empathyapp.org | *Unassigned*
 Security mgr | Tord | Tord for now, may change soon
