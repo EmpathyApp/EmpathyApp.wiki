@@ -1,1 +1,1 @@
-Please find the test record in this new location: [Test Overview]
+Please find the test record in this new location: [[Test Overview]]
