@@ -2,7 +2,9 @@ Reviewed by:
 * Tord
 
 
-[**Way of working for testers**](https://github.com/EmpathyApp/EmpathyApp/blob/master/docs/ways-of-working/tester.md)
+### Way of working for testers
+
+[Link to docs](https://github.com/EmpathyApp/EmpathyApp/blob/master/docs/ways-of-working/tester.md)
 
 
 ### Test record
@@ -29,11 +31,13 @@ Area          | TC doc writer | Testers
 ------------- | ------------- | -------
 Functionality | Tord          | Peijman
 Load          | Tord          | Tord
-Security      |               |
+Security      | Top secret    | Top secret
 Usability     | Peijman       | Peijman
 
 
 ### Test suite: Functionality
+
+These tests are best run in this order:
 
 1. tcf-registration
 2. tcf-login
@@ -42,6 +46,14 @@ Usability     | Peijman       | Peijman
 5. tcf-donate
 
 
-### Test suite: ___
+### Test suite: Load
+
+
+### Test suite: Security
+
+Top secret, if you have access please see [our google drive area about security](https://drive.google.com/folderview?id=0B_YFLvEhbTAqfnpzYllveG9iMmJHNHJuVjVqQ0JfVDNsRGlTX1duVjZtVWdTZ1YyRUlIaUE&usp=sharing)
+
+
+### Test suite: Usability
 
 
