@@ -34,6 +34,13 @@ Load          | Tord          | Tord
 Security      | Top secret    | Top secret
 Usability     | Peijman       | Peijman
 
+Tester   | OS        | Browser
+-------- | --------- | -------
+Tord     | Ubuntu 14 | FF 35
+Tord     | Android 4 | ____
+Peijman  | 
+Niharika | 
+
 
 ### Test suite: Functionality
 
