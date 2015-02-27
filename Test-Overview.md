@@ -42,7 +42,16 @@ Peijman  |
 Niharika | 
 
 
-### Test suite: Functionality
+### Test areas
+
+At the beginning of each filename there are three letters where "tc" stands for test case and...
+f stands for functionality (test case)
+l: load
+s: security
+u: usability
+o: other
+
+#### Functionality
 
 These tests are best run in this order:
 
@@ -53,14 +62,14 @@ These tests are best run in this order:
 5. tcf-donate
 
 
-### Test suite: Load
+#### Load
 
 
-### Test suite: Security
+#### Security
 
 Top secret, if you have access please see [our google drive area about security](https://drive.google.com/folderview?id=0B_YFLvEhbTAqfnpzYllveG9iMmJHNHJuVjVqQ0JfVDNsRGlTX1duVjZtVWdTZ1YyRUlIaUE&usp=sharing)
 
 
-### Test suite: Usability
+#### Usability
 
 
