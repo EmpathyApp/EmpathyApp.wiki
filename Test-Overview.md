@@ -11,7 +11,7 @@ Document reviewed by:
 
 Test case | TC+EA ver | Result | Browser/OS | Tester
 --------- | --------- | ------ | ---------- | ------
-[tcl-load](https://github.com/EmpathyApp/EmpathyApp/blob/master/manual-testing/tcl-load.md) | [611707e3af](https://github.com/EmpathyApp/EmpathyApp/commit/611707e3af235ff056a2ae14cb8e5f5b54a6b25e) | [6 clients max] | - | Tord
+[tcl-load](https://github.com/EmpathyApp/EmpathyApp/blob/master/manual-testing/tcl-load.md) | [611707e3af](https://github.com/EmpathyApp/EmpathyApp/commit/611707e3af235ff056a2ae14cb8e5f5b54a6b25e) | [[tcl-load-2015-03-02]] | - | Tord
 *Please fill in with more tests!* <3 |
 
 Notes on how this table can be used:
@@ -71,4 +71,3 @@ Top secret, if you have access please see [our google drive area about security]
 
 
 #### Usability
-
