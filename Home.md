@@ -50,7 +50,7 @@ Elvin |
 Release mgr | |
 Issue list mgr | Prash |
 Site mgr ihavearrived.org | Tord | For the subdomains (main domain is Tord's personal home page)
-Site mgr empathyapp.org | *Unassigned*
+Site mgr empathyapp.org | Peijman |
 Security mgr | Tord | Tord for now, may change soon
 Documentation mgr | Sebastian |
 Quality Assurance (QA) mgr | *Unassigned* | Anyone who wants this, please contact Tord (@SunyataZero)
