@@ -24,3 +24,11 @@ Removed the "pages" widget
 #### FTP: Delete the site
 NOTE: Be careful which part of the site you remove
 
+#### Softaculous: Restore the site
+
+#### Go back to the site
+
+###### Expected result: Things are restored to the point before the two deletions
+
+OK
+
