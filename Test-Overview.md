@@ -57,11 +57,11 @@ o: other
 
 These tests are best run in this order:
 
-1. tcf-registration
-2. tcf-login
-3. tcf-nss
-4. tcf-send-email
-5. tcf-donate
+1. [tcf-registration](https://github.com/EmpathyApp/EmpathyApp/blob/master/manual-testing/tcf-registration.md)
+2. [tcf-login](https://github.com/EmpathyApp/EmpathyApp/blob/master/manual-testing/tcf-login.md)
+3. [tcf-nss](https://github.com/EmpathyApp/EmpathyApp/blob/master/manual-testing/tcf-nss.md)
+4. [tcf-send-email](https://github.com/EmpathyApp/EmpathyApp/blob/master/manual-testing/tcf-send-email.md)
+5. [tcf-donate](https://github.com/EmpathyApp/EmpathyApp/blob/master/manual-testing/tcf-donate.md)
 
 
 #### Load
