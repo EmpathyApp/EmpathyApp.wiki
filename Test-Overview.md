@@ -12,8 +12,8 @@ Document reviewed by:
 Test case | TC+EA ver | Result | Browser/OS | Tester
 --------- | --------- | ------ | ---------- | ------
 [tcl-load](https://github.com/EmpathyApp/EmpathyApp/blob/master/manual-testing/tcl-load.md) | [611707e3af](https://github.com/EmpathyApp/EmpathyApp/commit/611707e3af235ff056a2ae14cb8e5f5b54a6b25e) | [[tcl-load-2015-03-02]] | - | Tord
-[tcl-performance](https://github.com/EmpathyApp/EmpathyApp/blob/master/manual-testing/tcl-performance.md) | [f1eb32d2e8](https://github.com/EmpathyApp/EmpathyApp/commit/f1eb32d2e8a44a278ff8ffe8bc0dda5060188d57) | [[tcl-performance-2015-03-02]] Yslow: 65/67 | FF35 / Ubuntu14
-2c0c6b93d4 | [[tco-backup-and-restore-2015-03-03]] OK | N/A
+[tcl-performance](https://github.com/EmpathyApp/EmpathyApp/blob/master/manual-testing/tcl-performance.md) | [f1eb32d2e8](https://github.com/EmpathyApp/EmpathyApp/commit/f1eb32d2e8a44a278ff8ffe8bc0dda5060188d57) | [[tcl-performance-2015-03-02]] Yslow: 65/67 | FF35 / Ubuntu14 | Tord
+tco-backup-and-restore | 2c0c6b93d4 | [[tco-backup-and-restore-2015-03-03]] OK | N/A | Tord
 *Please fill in with more tests!* <3 |
 
 Notes on how this table can be used:
