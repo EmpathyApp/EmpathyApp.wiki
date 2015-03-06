@@ -8,7 +8,7 @@ Activity | Status | Open issues | Templates/Checklists | Docs directory
 [*UX design*](http://en.wikipedia.org/wiki/User_experience_design) | Active | [link](https://github.com/EmpathyApp/EmpathyApp/labels/ux%20design)
 [*Tech design*](http://en.wikipedia.org/wiki/Software_design) | [Completed](https://github.com/EmpathyApp/EmpathyApp/tree/master/docs/planning) | [link](https://github.com/EmpathyApp/EmpathyApp/labels/tech%20design)
 [*Construction*](http://en.wikipedia.org/wiki/Software_construction) | [**Beta version**](https://github.com/EmpathyApp/EmpathyApp/archive/master.zip) | [link](https://github.com/EmpathyApp/EmpathyApp/labels/construction) | [link](https://github.com/EmpathyApp/EmpathyApp/wiki/Construction-checklist)
-[*Testing*](http://en.wikipedia.org/wiki/Software_testing) | [**Started**](https://github.com/EmpathyApp/EmpathyApp/wiki/Test-record) | [link](https://github.com/EmpathyApp/EmpathyApp/labels/testing) | [bug report](https://github.com/EmpathyApp/EmpathyApp/wiki/Bug-reporting-template/_edit)
+[*Testing*](http://en.wikipedia.org/wiki/Software_testing) | [**Started**](https://github.com/EmpathyApp/EmpathyApp/wiki/Test-Overview) | [link](https://github.com/EmpathyApp/EmpathyApp/labels/testing) | [bug report](https://github.com/EmpathyApp/EmpathyApp/wiki/Bug-reporting-template/_edit)
 [*Deployment*](http://en.wikipedia.org/wiki/Software_deployment) | Started | | [release](Release checklist)
 [*Maintenance*](http://en.wikipedia.org/wiki/Software_maintenance) | Not started |
 
