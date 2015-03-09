@@ -1,0 +1,142 @@
+Reviewed by:
+* Tord
+
+
+## Preparation
+
+* One caller account
+* One empathizer account
+  * Important: Verify that the empathizer account is really a "contributor" in wordpress
+* One admin account
+* Default setting for the donation multiplier (at the time of writing 0.75)
+  * If changed this can be reset in the admin interface in the Empathy App settings
+* Write access to the database (using for example sidu or myphpadmin)
+* Important: Please make sure there is one row or more for the caller you will be using in the Call Records table before starting the tests. If not then simply follow steps 7-10 and start from the first step again (The reason is that the first-time users get a rebate, this is tested later on in this test but not in the beginning)
+
+
+## Procedure
+
+----------------------------- new caller
+
+#### 1. Go to the email-form page
+
+#### 2. Enter a user name / skype name which *does not exist*
+
+#### 3. Enter a negative length, and press send
+Expected result: You get a message on the same page similar to "Please select a value no less than 1"
+
+#### 4. Enter zero as the length, and press send
+Expected result: You get a message on the same page similar to "Please enter a number"
+
+Result: OK
+
+#### 5. Enter a positive length more than 500, and press send
+Expected result: You get a message on the same page similar to "Please select a value less than 200"
+
+Result: OK ("Please select a value no more than 151")
+
+#### 6. Enter a positive length less than 100, but more than or equal to 1 (note the lenght entered) and press send
+Expected result: You see an error message (on a new page) similar to this one: "Incorrect skype name.</b> Email not sent. Please go back and try again"
+
+Result: OK ("Incorrect skype name. Email not sent. Please go back and try again")
+
+#### 7. Enter a user name / skype name which exist for a **caller** (called "subscriber" in wp)
+
+#### 8. Note the time (with minute accuracy)
+
+Recorded: 18:11
+
+#### 9. Enter a positive length, and press send
+Expected result: You get to a new page and get a message similar to this one "Email successfully sent to caller"
+
+Result: OK ("Email successfully sent to caller")
+
+#### 10. Go to your email account and check for new email messages
+Expected result: You see one (and only one) email that was sent at the time noted previously
+
+Result: OK
+
+#### 11. Go to your email client and open the new email
+Expected result: You see a message with
+* The display name (maybe the skype name for example) of the empathizer (the user that was logged in when sending the email)
+* A url containing
+  * A token
+  * A donation amount matching the call length which was noted before. donation = multiplier x length, where the multiplier is 0.75 by default (assuming this is not a first-time caller)
+
+Result: OK
+
+> Hi h_seldon,
+> 
+> Thank you so much for your recent empathy call! Congratulations on contributing to a more empathic world. :)
+> 
+> You talked with: empathizer_tord
+> Your skype session was: 2 minutes long
+> Your recommendation contribution is: $2
+> 
+> Please follow this link to complete payment within 24 hours: https://www.empathyapp.org/donation-form/?recamount=2&dbToken=id-54fdd45a8f5be6.94359700
+> 
+> See you next time!
+> 
+> The Empathy Team
+> 
+> PS
+> If you have any feedback please feel free to reply to this email and tell us your ideas or just your experience!
+
+#### 12. Go to the call records in the admin interface (logged in as an administrator)
+Expected result: You see that there is a new row where all columns values have been filled in except for the "actual donation" column which is -1
+
+Result: OK
+> 46	2015-03-09 17:11:54	2	-1	2	id-54fdd45a8f5be6.94359700	h_seldon	empathizer_tord
+
+#### 13. Remove all records for the caller account
+(using for example sidu or phpmyadmin)
+
+#### 14. Note the time (with minute accuracy)
+
+Recorded: 18:27
+
+#### 15. Enter **5 (five)** as the length, and press send
+Expected result: You get to a new page and get a message saying that ***no email was sent***
+
+Result: OK ("No email sent: First time caller and call length was five minutes or less")
+
+#### 16. Go to your email client
+Expected result: You see no message at the recorded time
+
+Result: OK (waited for at least 20 minutes)
+
+#### 17. Go to the call records in the admin interface (logged in as an administrator)
+Expected result: You see that there is a new row where all columns values have been filled in except for the "actual donation" column which is -1, recommended donation is 0 (5-5)
+
+PLEASE NOTE: This is filled in even though no email is sent
+
+Result: OK
+> 47	2015-03-09 17:27:30	0	-1	5	id-54fdd802df6b02.16410900	h_seldon	empathizer_tord
+  
+#### 18. Remove all records for the caller account
+(using for example sidu or phpmyadmin)
+
+#### 19. Note the time (with minute accuracy)
+
+Recorded: 19:17
+
+#### 20. Enter **10 (ten)** as the length, and press send
+Expected result: You get to a new page and get a message similar to this one "Email successfully sent to caller"
+
+Result: OK ("Email successfully sent to caller")
+
+#### 21. Go to your email client and open the new email
+Expected result: You see a message with
+* The display name (maybe the skype name for example) of the empathizer (the user that was logged in when sending the email)
+* A url containing
+  * A token
+  * A donation amount matching the call length which was noted before. donation = multiplier x length **- 5** (becase this is a first-time caller), where the multiplier is 0.75 by default
+
+Result: OK (five was subtracted from the amount)
+
+#### 22. Go to the call records in the admin interface (logged in as an administrator)
+Expected result: You see that there is a new row where all columns values have been filled in except for the "actual donation" column which is -1
+
+Result: OK
+
+> 48	2015-03-09 18:17:21	5	-1	10	id-54fde3b1c09543.90241069	h_seldon	empathizer_tord
