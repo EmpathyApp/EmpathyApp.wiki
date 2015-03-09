@@ -11,7 +11,7 @@ Document reviewed by:
 
 Test case | TC+EA ver | Test protocol | Result | Browser/OS | Tester
 --------- | --------- | ------------- | ------ | ---------- | ------
-- | - | [[tcf nss 2015 03 09]] |  | FF36/Lub14 | Tord
+- | - | [[tcf nss 2015 03 09]] | ***NOK*** | FF36/Lub14 | Tord
 - | - | [[tcf send email 2015 03 09]] | OK | FF36/Lub14 | Tord
 - | - |  [[tcf login 2015 03 09]] | OK |  FF36/Lub14 | Tord
 - | - | [[tcf registration 2015 03 09]] | OK | FF36/Lub14 | Tord
