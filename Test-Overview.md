@@ -16,7 +16,7 @@ Test protocol | Result | Browser/OS | Tester
 [[tcf send email 2015 03 09]] | OK | FF36/Lub14 | Tord
 [[tcf login 2015 03 09]] | OK |  FF36/Lub14 | Tord
 [[tcf registration 2015 03 09]] | OK | FF36/Lub14 | Tord
-[[tco browser compat 2015 03 07]] | ***NOK*** | Tord + Peijman
+[[tco browser compat 2015 03 07]] | ***NOK*** | - | Tord + Peijman
 [[tcl-load-2015-03-02]] | <-- | - | Tord
 [[tcl-performance-2015-03-02]] | <-- , *Yslow: 65/67* | FF35 / Ubuntu14 | Tord
 [[tco-backup-and-restore-2015-03-03]] | OK | N/A | Tord
