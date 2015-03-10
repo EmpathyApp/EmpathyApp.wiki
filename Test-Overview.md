@@ -11,6 +11,7 @@ Document reviewed by:
 
 Test protocol | Result | Browser/OS | Tester
 ------------- | ------ | ---------- | ------
+Special: [[Skype button compat browser and OS testing]] | <-- | Many | Many
 [[tcf donate 2015 03 09]] | OK | FF36/Lub14 | Tord
 [[tcf nss 2015 03 09]] | ***NOK*** | FF36/Lub14 | Tord
 [[tcf send email 2015 03 09]] | OK | FF36/Lub14 | Tord
