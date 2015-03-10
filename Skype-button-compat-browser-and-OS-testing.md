@@ -5,7 +5,7 @@
 
 Browser \ OS ->   | Ubuntu 14 | Win7    | Win8    | Android | MacOS X | iOS ver??
 ------------------|-----------|---------|---------|---------|---------|-----------
-Firefox           | OK [TD]   | OK [TD] | **NOK** (2) |         | OK [SJ] |
+Firefox           | OK [TD]   | OK [TD] | ***NOK*** (2) |         | OK [SJ] |
 Chrome            | ***NOK*** (1)   | OK [TD] | OK [SK] | OK (3)  | OK [PK] |
 IE                | N/A       |OK [TD] (v8) ***NOK***(v11)| OK [Ph] | N/A     | N/A     |
 Safari            | N/A       | OK [TD] |         | N/A     | OK [SJ] [PK] | OK [PK]
