@@ -7,7 +7,7 @@ Browser \ OS ->   | Ubuntu 14 | Win7    | Win8    | Android | MacOS X | iOS ver?
 ------------------|-----------|---------|---------|---------|---------|-----------
 Firefox           | OK [TD]   | OK [TD] | ***NOK*** (2) |         | OK [SJ] |
 Chrome            | ***NOK*** (1)   | OK [TD] | OK [SK] | OK (3)  | OK [PK] |
-IE                | N/A       |OK [TD] (v8) ***NOK***(v11)| OK [Ph] | N/A     | N/A     |
+IE                | N/A       |v8:OK [TD] v11:(5)| OK [Ph] | N/A     | N/A     |
 Safari            | N/A       | OK [TD] |         | N/A     | OK [SJ] [PK] | OK [PK]
 Notes             |           |         |         | (4)     |         |
 
@@ -15,4 +15,4 @@ Notes             |           |         |         | (4)     |         |
 2. [PB] We need to click a 2nd time for the call to start
 3. [TD] Off-topic: We had problems with the AJAX updates
 4. Andriod browser is OK, UC browser is OK
-5. 
+5. [TD at TSDs computer] both calls and does a search
