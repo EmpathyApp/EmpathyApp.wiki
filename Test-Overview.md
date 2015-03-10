@@ -9,17 +9,17 @@ Document reviewed by:
 
 ### Test record
 
-Test case | TC+EA ver | Test protocol | Result | Browser/OS | Tester
---------- | --------- | ------------- | ------ | ---------- | ------
-- | - | [[tcf donate 2015 03 09]] |  | FF36/Lub14 | Tord
-- | - | [[tcf nss 2015 03 09]] | ***NOK*** | FF36/Lub14 | Tord
-- | - | [[tcf send email 2015 03 09]] | OK | FF36/Lub14 | Tord
-- | - |  [[tcf login 2015 03 09]] | OK |  FF36/Lub14 | Tord
-- | - | [[tcf registration 2015 03 09]] | OK | FF36/Lub14 | Tord
-- | - | [[tco browser compat 2015 03 07]] | ***NOK*** | Tord + Peijman
-[tcl-load](https://github.com/EmpathyApp/EmpathyApp/blob/master/manual-testing/tcl-load.md) | [611707e3af](https://github.com/EmpathyApp/EmpathyApp/commit/611707e3af235ff056a2ae14cb8e5f5b54a6b25e) | [[tcl-load-2015-03-02]] | <-- | - | Tord
-[tcl-performance](https://github.com/EmpathyApp/EmpathyApp/blob/master/manual-testing/tcl-performance.md) | [f1eb32d2e8](https://github.com/EmpathyApp/EmpathyApp/commit/f1eb32d2e8a44a278ff8ffe8bc0dda5060188d57) | [[tcl-performance-2015-03-02]] | <- , Yslow: 65/67 | FF35 / Ubuntu14 | Tord
-tco-backup-and-restore | 2c0c6b93d4 | [[tco-backup-and-restore-2015-03-03]] | OK | N/A | Tord
+Test protocol | Result | Browser/OS | Tester
+------------- | ------ | ---------- | ------
+[[tcf donate 2015 03 09]] | OK | FF36/Lub14 | Tord
+[[tcf nss 2015 03 09]] | ***NOK*** | FF36/Lub14 | Tord
+[[tcf send email 2015 03 09]] | OK | FF36/Lub14 | Tord
+[[tcf login 2015 03 09]] | OK |  FF36/Lub14 | Tord
+[[tcf registration 2015 03 09]] | OK | FF36/Lub14 | Tord
+[[tco browser compat 2015 03 07]] | ***NOK*** | Tord + Peijman
+[[tcl-load-2015-03-02]] | <-- | - | Tord
+[[tcl-performance-2015-03-02]] | <- , Yslow: 65/67 | FF35 / Ubuntu14 | Tord
+[[tco-backup-and-restore-2015-03-03]] | OK | N/A | Tord
 *Please fill in with more tests!* <3 |
 
 Notes on how this table can be used:
