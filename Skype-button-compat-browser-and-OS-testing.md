@@ -4,10 +4,10 @@
 
 Browser \ OS ->   | Ubuntu 14 | Win7    | Win8    | Android | MacOS X | iOS ver??
 ------------------|-----------|---------|---------|---------|---------|-----------
-Firefox           | OK [TD]   | OK [TD] | NOK (2) |         |         |
-Chrome            | NOK (1)   | OK [TD] | OK [SK] | OK (3)  | OK      |
+Firefox           | OK [TD]   | OK [TD] | NOK (2) |         | OK [SJ] |
+Chrome            | NOK (1)   | OK [TD] | OK [SK] | OK (3)  | OK [PK] |
 IE                | N/A       | OK [TD] | OK [Ph] | N/A     |         |
-Safari            | N/A       | OK [TD] |         | N/A     |OK       |
+Safari            | N/A       | OK [TD] |         | N/A     | OK [SJ] [PK] |
 Notes             |           |         |         | (4)     |         |
 
 1. [TD] Does not work, only starts a search
@@ -15,4 +15,3 @@ Notes             |           |         |         | (4)     |         |
 3. [TD] Off-topic: We had problems with the AJAX updates
 4. Andriod browser is OK, UC browser is OK
 5. 
-
