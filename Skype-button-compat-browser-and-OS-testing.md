@@ -1,3 +1,4 @@
+* This test only covers testing of pressing the NSS button to call, **there are other skype compat tests that we need to take into account when deciding which systems are supported**
 * Please note: All tests **assume that skype has been started**
 * The table assumes the latest vesrion if not otherwise specified
 * The two letters within the square brackeds show which person conducted the test
