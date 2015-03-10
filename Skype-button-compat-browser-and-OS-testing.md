@@ -5,9 +5,9 @@
 Browser \ OS ->   | Ubuntu 14 | Win7    | Win8    | Android | MacOS X | iOS ver??
 ------------------|-----------|---------|---------|---------|---------|-----------
 Firefox           | OK [TD]   | OK [TD] | NOK (2) |         |         |
-Chrome            | NOK (1)   | OK [TD] | OK [SK] | OK (3)  |         |
+Chrome            | NOK (1)   | OK [TD] | OK [SK] | OK (3)  | OK      |
 IE                | N/A       | OK [TD] | OK [Ph] | N/A     |         |
-Safari            | N/A       | OK [TD] |         | N/A     |         |
+Safari            | N/A       | OK [TD] |         | N/A     |OK       |
 Notes             |           |         |         | (4)     |         |
 
 1. [TD] Does not work, only starts a search
