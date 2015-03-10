@@ -1,10 +1,18 @@
+* Please note: All tests **assume that skype has been started**
+* The table assumes the latest vesrion if not otherwise specified
+* The two letters within the square brackeds show which person conducted the test
 
-Browser \ OS ->   | Ubuntu 14 | Win7    | Win8    | MacOS X
-------------------|-----------|---------|---------|--------
-Firefox           | OK        |         | NOK (2) |
-Chrome            | NOK (1)   |         | OK [PB] |
-IE                | N/A       |         |
+Browser \ OS ->   | Ubuntu 14 | Win7    | Win8    | Android | MacOS X | iOS ver??
+------------------|-----------|---------|---------|---------|---------|-----------
+Firefox           | OK [TD]   | OK [TD] | NOK (2) |         |         |
+Chrome            | NOK (1)   | OK [TD] | OK [SK] | OK (3)  |         |
+IE                | N/A       | OK [TD] | OK [Ph] | N/A     |         |
+Safari            | N/A       | OK [TD] |         | N/A     |         |
+Notes             |           |         |         | (4)     |         |
 
-1. Does not work, only starts a search
+1. [TD] Does not work, only starts a search
 2. [PB] We need to click a 2nd time for the call to start
+3. [TD] Off-topic: We had problems with the AJAX updates
+4. Andriod browser is OK, UC browser is OK
+5. 
 
