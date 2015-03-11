@@ -10,7 +10,7 @@ Activity | Status | Open issues | Templates/Checklists | Docs directory
 [*Construction*](http://en.wikipedia.org/wiki/Software_construction) | [**Beta version**](https://github.com/EmpathyApp/EmpathyApp/releases) | [link](https://github.com/EmpathyApp/EmpathyApp/labels/construction) | [link](https://github.com/EmpathyApp/EmpathyApp/wiki/Construction-checklist)
 [*Testing*](http://en.wikipedia.org/wiki/Software_testing) | [Completed](https://github.com/EmpathyApp/EmpathyApp/wiki/Test-Overview) | [link](https://github.com/EmpathyApp/EmpathyApp/labels/testing) | [bug report](https://github.com/EmpathyApp/EmpathyApp/wiki/Bug-reporting-template/_edit)
 [*Deployment*](http://en.wikipedia.org/wiki/Software_deployment) | Completed | | [release](Release checklist)
-[*Maintenance*](http://en.wikipedia.org/wiki/Software_maintenance) | [Started]() |
+[*Maintenance*](http://en.wikipedia.org/wiki/Software_maintenance) | [Started](https://github.com/EmpathyApp/EmpathyApp/blob/master/docs/ways-of-working/howto/analyzing-log-files.md) |
 
 
 Here are a couple of supporting activites:
@@ -48,7 +48,7 @@ Elvin |
 [Mgt Role](https://github.com/EmpathyApp/EmpathyApp/tree/master/docs/ways-of-working) | Person assigned | Notes
 --- | --- | ---
 Release mgr | |
-Issue list mgr | Prash |
+Issue list mgr | Tord |
 Site mgr ihavearrived.org | Tord | For the subdomains (main domain is Tord's personal home page)
 Site mgr empathyapp.org | Peijman |
 Security mgr | Tord | Tord for now, may change soon
